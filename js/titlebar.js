@@ -92,7 +92,7 @@ SharkGame.TitleBar = {
     wikiLink: {
         name: "wiki",
         main: false,
-        link: "wiki/",
+        link: "wiki/index.html", //idk if this will fix it i might change back
     },
 
     discordLink: {

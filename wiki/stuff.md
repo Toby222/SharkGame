@@ -1,6 +1,6 @@
 # Stuff
 
-![centre\|All the goods we've acquired are now being stored and itemised in a mostly flooded cavern system. No more stray currents washing it all away hopefully!](images/w1pg.png)This page lists every item available in-game and the income gained (or lost) from those items. The availability of these resources vary [from world to world](worlds.md) and may be dependent on [research](laboratory.md). Cost increases by the base cost for each unit, so your first shark will cost 5 fish while your tenth will cost 50. This number is dependent only on how many units you currently possess, so you can buy and dispose of your tenth shark as many times as you want and it will always cost the same.
+![centre\|All the goods we've acquired are now being stored and itemised in a mostly flooded cavern system. No more stray currents washing it all away hopefully!](./images/w1pg.png)This page lists every item available in-game and the income gained (or lost) from those items. The availability of these resources vary [from world to world](worlds.md) and may be dependent on [research](laboratory.md). Cost increases by the base cost for each unit, so your first shark will cost 5 fish while your tenth will cost 50. This number is dependent only on how many units you currently possess, so you can buy and dispose of your tenth shark as many times as you want and it will always cost the same.
 
 ## **Basic**
 

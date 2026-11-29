@@ -1,6 +1,6 @@
 # Artifacts
 
-![centre\|thumb\|400x400px\|You may not remember everything, but you are something more than a shark now.](images/reflection.png) After entering the [Gateway](gateway.md) you have the option to purchase any of 5 randomly chosen Artifacts in exchange for Essence. You may purchase as many as you can afford, and once an Artifact has been purchased at one level the next level will immediately become available. The maximum level of each Artifact is 10, with the exception of Time Anemone (which maxes out at level 5) and Distant Foresight (which maxes out at level 15).
+![centre\|thumb\|400x400px\|You may not remember everything, but you are something more than a shark now.](./images/reflection.png) After entering the [Gateway](gateway.md) you have the option to purchase any of 5 randomly chosen Artifacts in exchange for Essence. You may purchase as many as you can afford, and once an Artifact has been purchased at one level the next level will immediately become available. The maximum level of each Artifact is 10, with the exception of Time Anemone (which maxes out at level 5) and Distant Foresight (which maxes out at level 15).
 
 There are three types of Artifacts, each with its own scaling cost and effect:
 

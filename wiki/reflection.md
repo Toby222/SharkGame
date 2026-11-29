@@ -1,6 +1,6 @@
 # Reflection
 
-![](images/reflection.png)
+![](./images/reflection.png)
 
 The **Reflection** is a prestige system added in spencers145's Shark Game: New Frontiers, serving as an expansion of the previous [Artifacts](artifacts.md) prestige system in Cirrial's Unnamed Shark Game.
 

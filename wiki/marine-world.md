@@ -1,6 +1,6 @@
 # Marine World
 
-*A serene blue world. Peaceful, beautiful, so close to home.*![centre\|400x400px](images/marineworld.png)
+*A serene blue world. Peaceful, beautiful, so close to home.*![centre\|400x400px](./images/marineworld.png)
 
 > **You are a shark in a strange blue sea.**
 

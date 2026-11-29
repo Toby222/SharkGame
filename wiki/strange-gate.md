@@ -1,6 +1,6 @@
 # Strange Gate
 
-![centre\|thumb\|400x400px\|A foreboding circular structure, closed shut. There are many slots, and a sign you know to mean 'insert items here'.](images/gateclosed.png) The Strange Gate is unlocked by the researchable upgrade [Chasm Exploration](laboratory.md#chasm-exploration), costing 1K [Sharks](shark.md), 1M Science and 50K Fish. Once discovered the gate asks for 6 different items in specific quantities. These quantities must be met all at once, as the gate will not accept partial payments. The items the gate requests are determined by the type of world, and the quantity requested is the base amount multiplied by both the climate level and the gate cost multiplier of the gate controller artifact. The formula for this can be shown as ((BaseCost) \* (ClimateLevel) \* (GateCostMultiplier)), with the gate cost multiplier formula being (0.9 ^ GateControllerLevel)
+![centre\|thumb\|400x400px\|A foreboding circular structure, closed shut. There are many slots, and a sign you know to mean 'insert items here'.](./images/gateclosed.png) The Strange Gate is unlocked by the researchable upgrade [Chasm Exploration](laboratory.md#chasm-exploration), costing 1K [Sharks](shark.md), 1M Science and 50K Fish. Once discovered the gate asks for 6 different items in specific quantities. These quantities must be met all at once, as the gate will not accept partial payments. The items the gate requests are determined by the type of world, and the quantity requested is the base amount multiplied by both the climate level and the gate cost multiplier of the gate controller artifact. The formula for this can be shown as ((BaseCost) \* (ClimateLevel) \* (GateCostMultiplier)), with the gate cost multiplier formula being (0.9 ^ GateControllerLevel)
 
 Once all 6 slots are filled the gate opens and you can enter the [Gateway](gateway.md). From there you can purchase [Artifacts](artifacts.md) and proceed to other [Worlds](worlds.md).
 
@@ -14,13 +14,13 @@ Once all 6 slots are filled the gate opens and you can enter the [Gateway](gatew
 
 ## Special Events
 
-![The gate beckons. The secret must be unlocked. (Requirement: Buy Chasm Exploration)](images/w1p13.png) The gate beckons. The secret must be unlocked. (Requirement: Buy Chasm Exploration)
+![The gate beckons. The secret must be unlocked. (Requirement: Buy Chasm Exploration)](./images/w1p13.png) The gate beckons. The secret must be unlocked. (Requirement: Buy Chasm Exploration)
 
-![The other sharks obey and respect you, but they seem to fear you. It is not clear if you are truly a shark anymore, or something... else. (Get 10 Essence)](images/10essence.png) The other sharks obey and respect you, but they seem to fear you. It is not clear if you are truly a shark anymore, or something... else. (Get 10 Essence)
+![The other sharks obey and respect you, but they seem to fear you. It is not clear if you are truly a shark anymore, or something... else. (Get 10 Essence)](./images/10essence.png) The other sharks obey and respect you, but they seem to fear you. It is not clear if you are truly a shark anymore, or something... else. (Get 10 Essence)
 
-![A foreboding circular structure, closed shut. One slot remains.](images/gateoneslot.png) A foreboding circular structure, closed shut. One slot remains.
+![A foreboding circular structure, closed shut. One slot remains.](./images/gateoneslot.png) A foreboding circular structure, closed shut. One slot remains.
 
-![The water glows and shimmers within it. A gentle tug pulls at you.](images/scene-gate-open.png) The water glows and shimmers within it. A gentle tug pulls at you.
+![The water glows and shimmers within it. A gentle tug pulls at you.](./images/scene-gate-open.png) The water glows and shimmers within it. A gentle tug pulls at you.
 
 ## Trivia
 

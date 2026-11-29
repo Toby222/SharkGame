@@ -1,6 +1,6 @@
 # Haven World
 
-*An aquamarine world of plenty. So beautiful, yet so vulnerable.*![centre\|400x400px](images/whp1.png)
+*An aquamarine world of plenty. So beautiful, yet so vulnerable.*![centre\|400x400px](./images/whp1.png)
 
 > **You are a shark in a thriving aquamarine sea.**
 

@@ -1,6 +1,6 @@
 # Chaotic World
 
-*A frenetic world, torn by immaterial force.*![centre\|400x400px](images/wtep1.png)
+*A frenetic world, torn by immaterial force.*![centre\|400x400px](./images/wtep1.png)
 
 > **You are a shark in a swirling teal sea.**
 

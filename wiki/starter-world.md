@@ -1,6 +1,6 @@
 # Starter World
 
-![](images/w1p0.png)
+![](./images/w1p0.png)
 
 > **You are a shark in a strange blue sea.**
 

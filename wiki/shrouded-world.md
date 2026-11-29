@@ -1,6 +1,6 @@
 # Shrouded World
 
-*A dark, murky ocean of secrecy and danger.*![centre\|400x400px](images/shoudedwrld.png)
+*A dark, murky ocean of secrecy and danger.*![centre\|400x400px](./images/shoudedwrld.png)
 
 > **You are a shark in a dark mysterious sea.**
 
@@ -49,7 +49,7 @@ NOTE: Materials produced by animals with jobs which are also subject to a boost 
 
 ## Special Events
 
-![The chimaeras are ancient kin of the shark kind, reunited through wild coincidence. What peerless wonders have they found in the dark? (Get 5 Chimaera)](images/shroudedworld.png)  
+![The chimaeras are ancient kin of the shark kind, reunited through wild coincidence. What peerless wonders have they found in the dark? (Get 5 Chimaera)](./images/shroudedworld.png)  
 <span class="medDesc" id="extraMessage" style="opacity: 1;">The chimaeras are ancient kin of the shark kind, reunited through wild coincidence. What peerless wonders have they found in the dark? </span>(Get 5 Chimaera)
 
 ## Ending messages

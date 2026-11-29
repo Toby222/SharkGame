@@ -1,6 +1,6 @@
 # Frigid World
 
-*A cold, chilling ocean freezing slowly to death.*![centre\|400x400px](images/frigidworld.png)
+*A cold, chilling ocean freezing slowly to death.*![centre\|400x400px](./images/frigidworld.png)
 
 > **You are a shark in a freezing white sea.**
 
@@ -46,9 +46,9 @@ Frozen worlds have, as you might expect, very few resources. What they do have i
 
 ## Special Events
 
-![Something has to be done before the ice destroys us all! Maybe a machine can save us? (Get 50 Ice)](images/wfp2.png) Something has to be done before the ice destroys us all! Maybe a machine can save us? (Get 50 Ice)
+![Something has to be done before the ice destroys us all! Maybe a machine can save us? (Get 50 Ice)](./images/wfp2.png) Something has to be done before the ice destroys us all! Maybe a machine can save us? (Get 50 Ice)
 
-![So cold. So hungry. So hopeless. (Get 200 Ice)](images/wfp1.png) So cold. So hungry. So hopeless. (Get 200 Ice)
+![So cold. So hungry. So hopeless. (Get 200 Ice)](./images/wfp1.png) So cold. So hungry. So hopeless. (Get 200 Ice)
 
 ## Ending Messages
 

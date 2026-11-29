@@ -1,6 +1,6 @@
 # Log Entries
 
-![](images/w1p7.png)
+![](./images/w1p7.png)
 
 The game log sits under the Stuff table on the left side of the game screen. Every action you take adds an entry, but no more than 50 can be displayed at a time. The game also updates the log when it is saved or autosaved, so many of these entries may be missed.
 

@@ -1,6 +1,6 @@
 # Recycler
 
-![centre\|400x400px\|The recycler allows for the repurposing of any and all of your unwanted materials. Feed the machines. Feed them. ](images/w1pr.png) The Recycler is unlocked at the [Laboratory](laboratory.md#recycler), and provides a way to convert excess resources or machinery into Residue, which may in turn be reconverted by the Recycler into other resources or machinery.
+![centre\|400x400px\|The recycler allows for the repurposing of any and all of your unwanted materials. Feed the machines. Feed them. ](./images/w1pr.png) The Recycler is unlocked at the [Laboratory](laboratory.md#recycler), and provides a way to convert excess resources or machinery into Residue, which may in turn be reconverted by the Recycler into other resources or machinery.
 
 It should be noted that in [Abandoned](abandoned-world.md) worlds the recycler produces 0.00001 tar for every 1 Residue produced.
 

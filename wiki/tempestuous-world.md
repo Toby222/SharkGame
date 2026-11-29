@@ -1,6 +1,6 @@
 # Tempestuous World
 
-*A swirling maelstrom of storms where nothing rests.* ![centre\|402x402px](images/wtp0.png)
+*A swirling maelstrom of storms where nothing rests.* ![centre\|402x402px](./images/wtp0.png)
 
 > **You are a shark in a stormy grey sea.**
 

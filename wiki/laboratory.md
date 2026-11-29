@@ -1,6 +1,6 @@
 # Laboratory
 
-![](images/w1pl.png)
+![](./images/w1pl.png)
 
 The Laboratory unlocks after getting 10 Science. Certain research must be conducted in order to move on to the next world, but not all research is available in every world.
 
@@ -132,7 +132,7 @@ These upgrades are available in only one world each: Abandoned, Frigid, Shrouded
 
 Normal pens and paper don't work underwater, but pencils can still be used with specialized writing surfaces. Several types are available, ranging from simple plastic to screens embedded with magnetic particles. You can even buy traditional notebooks filled with waterproofed, tear-resistant paper. The most commonly used underwater "clipboards" are inexpensive standard dive slates: small plastic rectangles, often with a pencil attached and a place to hook it on to your person.[1]
 
-![Sort of just off to the side, the science sharks quietly wrap up their badly disguised party and pretend to work. Looks like that's it! No more things to figure out. (Research all upgrades)](images/wtep3.png)  
+![Sort of just off to the side, the science sharks quietly wrap up their badly disguised party and pretend to work. Looks like that's it! No more things to figure out. (Research all upgrades)](./images/wtep3.png)  
 Sort of just off to the side, the science sharks quietly wrap up their badly disguised party and pretend to work. Looks like that's it! No more things to figure out. (Research all upgrades)
 
 [1] [Scuba Essentials: Underwater Writing Devices](https://dipndive.com/blog/scuba-essentials-underwater-writing-devices/)

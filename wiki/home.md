@@ -1,6 +1,6 @@
 # Shark Game Wiki
 
-![](images/sharklogo.png)
+![](./images/sharklogo.png)
 
 **!!THIS WIKI IS CURRENTLY UNDER DEVELOPMENT AND ITS CURRENT FORM IS NOT FINAL!!** <br>
 *For the people working on the game, while optional itd be nice if you could add in your world or changes to this wiki before publishing (Though I will just do it if you dont)*
@@ -14,13 +14,13 @@ In 2020, [spencers145](https://github.com/spencers145) sought to revive the game
 
 <div class="buttons">
 
-[![](images/homesea-1.png) Your journey begins here!<br>You are a shark in a strange blue sea.](starter-world.md)
+[![](./images/homesea-1.png) Your journey begins here!<br>You are a shark in a strange blue sea.](starter-world.md)
 
-[![](images/whp1-1.png) Plenty of fish in the sea...<br>Discover all the different ways you can hoard them!](stuff.md)
+[![](./images/whp1-1.png) Plenty of fish in the sea...<br>Discover all the different ways you can hoard them!](stuff.md)
 
-[![](images/w1p9-1.png) Make with the science.<br>So much to learn, so little time!](laboratory.md)
+[![](./images/w1p9-1.png) Make with the science.<br>So much to learn, so little time!](laboratory.md)
 
-[![](images/w1p12-1.png) Dive deeper...<br>Find out what lays beyond the gate.](story.md)
+[![](./images/w1p12-1.png) Dive deeper...<br>Find out what lays beyond the gate.](story.md)
 
 </div>
 

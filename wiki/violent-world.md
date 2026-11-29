@@ -1,6 +1,6 @@
 # Violent World
 
-*An ocean boiling and choking under sulfuric fumes.* ![centre\|400x400px](images/violentworld.png)
+*An ocean boiling and choking under sulfuric fumes.* ![centre\|400x400px](./images/violentworld.png)
 
 > **You are a shark in a searing red sea.**
 

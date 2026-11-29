@@ -1,6 +1,6 @@
 # Bibliography
 
-![](images/w1p8.png)
+![](./images/w1p8.png)
 
 Intrigued by the trivia you've seen here? Here is a full bibliography for all trivia used on this wiki!
 

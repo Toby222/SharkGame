@@ -1,6 +1,6 @@
 # Abandoned World
 
-*A dying world filled with machinery.*![centre\|400x400px](images/abandonedworld.png)
+*A dying world filled with machinery.*![centre\|400x400px](./images/abandonedworld.png)
 
 > **You are a shark in a murky dark green sea.**
 
@@ -54,9 +54,9 @@ Abandoned worlds have plenty of resources and plenty of [Frenzy](stuff.md#frenzy
 
 ## Special Events
 
-![The tar is killing everything! Maybe a machine can save us? (Get 20 Tar)](images/wap1.png) The tar is killing everything! Maybe a machine can save us? (Get 20 Tar)
+![The tar is killing everything! Maybe a machine can save us? (Get 20 Tar)](./images/wap1.png) The tar is killing everything! Maybe a machine can save us? (Get 20 Tar)
 
-![Only machines will remain. All is lost. All is lost. (Get 200 Tar)](images/wap2.png) Only machines will remain. All is lost. All is lost. (Get 200 Tar)
+![Only machines will remain. All is lost. All is lost. (Get 200 Tar)](./images/wap2.png) Only machines will remain. All is lost. All is lost. (Get 200 Tar)
 
 ## Ending messages
 

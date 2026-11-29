@@ -1,6 +1,6 @@
 # Gateway
 
-![](images/scene-gate-open.png)
+![](./images/scene-gate-open.png)
 
 You are a shark in the space between worlds.
 

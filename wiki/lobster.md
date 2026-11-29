@@ -2,7 +2,7 @@
 
 <div class="infobox">
 
-![](images/lobster.png)
+![](./images/lobster.png)
 
 | Lobster      |                                                          |
 |--------------|----------------------------------------------------------|

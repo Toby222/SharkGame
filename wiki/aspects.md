@@ -3,7 +3,7 @@
 > **New Frontiers Exclusive!** The following content is only available in the *New Frontiers* version.
 
   
-!["placeholder"](images/10essence.png)
+!["placeholder"](./images/10essence.png)
 
 In the *New Frontiers* version of Shark Game, [Artifacts](artifacts.md) are entirely removed from the game. Instead, they are replaced with *aspects.* Aspects work similarly to Artifacts and require essence to obtain. Aspects cannot be obtained within worlds and must be obtained after a world is completed (or skipped).
 
@@ -19,37 +19,37 @@ Below are a list of all Aspects, as well as the requirements and costs for each 
 
 | Icon                                   | Name                    | Description | Caption | Cost | Other Requirement     |
 |----------------------------------------|-------------------------|-------------|---------|------|-----------------------|
-| ![](images/apotheosis.png)             | Apotheosis              |             |         |      | none                  |
-| ![](images/tokenofindustry.png)        | Token of Industry       |             |         |      | Apotheosis            |
-| ![](images/coordinatedcooperation.png) | Coordinated Cooperation |             |         |      | Token of Industry     |
-| ![](images/thehourhand.png)            | The Hour Hand           |             |         |      | Token of Industry     |
-| ![](images/pathofenlightenment.png)    | Path of Enlightenment   |             |         |      | Apotheosis            |
-| ![](images/distantforesight.png)       | Distant Foresight       |             |         |      | Path of Enlightenment |
-| ![](images/destinygamble.png)          | Destiny Gamble          |             |         |      | Distant Foresight     |
-| ![](images/infinityvision.png)         | Infinity Vision         |             |         |      | Distant Foresight     |
-| ![](images/cleanslate.png)             | Clean Slate             |             |         |      | Distant Foresight     |
-| ![](images/meditation.png)             | Meditation              |             |         |      | Path of Enlightenment |
-| ![](images/patience.png)               | Patience                |             |         |      | Meditation            |
-| ![](images/gumption.png)               | Gumption                |             |         |      | Meditation            |
-| ![](images/thedial.png)                | The Dial                |             |         |      | Patience              |
+| ![](./images/apotheosis.png)             | Apotheosis              |             |         |      | none                  |
+| ![](./images/tokenofindustry.png)        | Token of Industry       |             |         |      | Apotheosis            |
+| ![](./images/coordinatedcooperation.png) | Coordinated Cooperation |             |         |      | Token of Industry     |
+| ![](./images/thehourhand.png)            | The Hour Hand           |             |         |      | Token of Industry     |
+| ![](./images/pathofenlightenment.png)    | Path of Enlightenment   |             |         |      | Apotheosis            |
+| ![](./images/distantforesight.png)       | Distant Foresight       |             |         |      | Path of Enlightenment |
+| ![](./images/destinygamble.png)          | Destiny Gamble          |             |         |      | Distant Foresight     |
+| ![](./images/infinityvision.png)         | Infinity Vision         |             |         |      | Distant Foresight     |
+| ![](./images/cleanslate.png)             | Clean Slate             |             |         |      | Distant Foresight     |
+| ![](./images/meditation.png)             | Meditation              |             |         |      | Path of Enlightenment |
+| ![](./images/patience.png)               | Patience                |             |         |      | Meditation            |
+| ![](./images/gumption.png)               | Gumption                |             |         |      | Meditation            |
+| ![](./images/thedial.png)                | The Dial                |             |         |      | Patience              |
 
 \|-\|Non-Core=
 
 | Icon                                    | Name                     | Description | Caption | Cost | Other Requirement       |
 |-----------------------------------------|--------------------------|-------------|---------|------|-------------------------|
-| ![](images/overtime.png)                | Overtime                 |             |         |      | The Hour Hand           |
-| ![](images/doubletime.png)              | Double Time              |             |         |      | The Hour Hand           |
-| ![](images/pathoftime.png)              | Path of Time             |             |         |      | Apotheosis              |
-| ![](images/internalcalculator.png)      | Internal Calculator      |             |         |      | Path of Time            |
-| ![](images/extensiveorganization.png)   | Extensive Organization   |             |         |      | Internal Calculator     |
-| ![](images/crystallineskin.png)         | Crystalline Skin         |             |         |      | Path of Time            |
-| ![](images/pathofindustry.png)          | Path of Industry         |             |         |      | Apotheosis              |
-| ![](images/theplan.png)                 | The Plan                 |             |         |      | Path of Industry        |
-| ![](images/constructedconception.png)   | Constructed Conception   |             |         |      | The Plan                |
-| ![](images/collectivecooperation.png)   | Collective Cooperation   |             |         |      | The Plan                |
-| ![](images/synthetictransmutation.png)  | Synthetic Transmutation  |             |         |      | Path of Industry        |
-| ![](images/mechanicalmanifestation.png) | Mechanical Manifestation |             |         |      | Synthetic Transmutation |
-| ![](images/amorphousassembly.png)       | Amorphous Assembly       |             |         |      | Synthetic Transmutation |
+| ![](./images/overtime.png)                | Overtime                 |             |         |      | The Hour Hand           |
+| ![](./images/doubletime.png)              | Double Time              |             |         |      | The Hour Hand           |
+| ![](./images/pathoftime.png)              | Path of Time             |             |         |      | Apotheosis              |
+| ![](./images/internalcalculator.png)      | Internal Calculator      |             |         |      | Path of Time            |
+| ![](./images/extensiveorganization.png)   | Extensive Organization   |             |         |      | Internal Calculator     |
+| ![](./images/crystallineskin.png)         | Crystalline Skin         |             |         |      | Path of Time            |
+| ![](./images/pathofindustry.png)          | Path of Industry         |             |         |      | Apotheosis              |
+| ![](./images/theplan.png)                 | The Plan                 |             |         |      | Path of Industry        |
+| ![](./images/constructedconception.png)   | Constructed Conception   |             |         |      | The Plan                |
+| ![](./images/collectivecooperation.png)   | Collective Cooperation   |             |         |      | The Plan                |
+| ![](./images/synthetictransmutation.png)  | Synthetic Transmutation  |             |         |      | Path of Industry        |
+| ![](./images/mechanicalmanifestation.png) | Mechanical Manifestation |             |         |      | Synthetic Transmutation |
+| ![](./images/amorphousassembly.png)       | Amorphous Assembly       |             |         |      | Synthetic Transmutation |
 
 </tabber>
 

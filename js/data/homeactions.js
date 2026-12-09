@@ -3354,10 +3354,10 @@ SharkGame.HomeActions = {
                 "<i>More outcomes will be written soon enough.</i>",
             ],
             multiOutcomes: [
-                "The mudskippers' fins are wide; good for snaring.",
+                "The mudskippers' fins are wide; good for catching.",
                 "<i>More outcomes will be written soon enough.</i>",
             ],
-            helpText: "Put together a drifting puppet to catch driftwood in a seagrass net.",
+            helpText: "Put together a wide-finned puppet to catch driftwood in a seagrass net.",
         }, // end of machine code
         getHardbarkSmith: {
             name: "Assemble hardbark smith",

@@ -103,6 +103,241 @@ SharkGame.Events = {
             }
         },
     },
+    shoreHandleSandstorm: {
+        handlingTime: "beforeTick",
+        priority: 0,
+        getAction() {
+            if (SharkGame.World.worldType !== "shore") {
+                return "remove";
+            }
+            return "trigger";
+        },
+        trigger() {
+            if (!SharkGame.flags.sandstorm) {
+                SharkGame.flags.sandstorm = {
+                    roughSand: 10000,
+                };
+            }
+            const sandstorm = SharkGame.ResourceMap.get("world");
+            if (!sandstorm.baseIncome) {
+                sandstorm.baseIncome = {};
+                sandstorm.income = {};
+            }
+            sandstorm.baseIncome.roughSand = Math.min(1, (SharkGame.flags.sandstorm.roughSand - res.getResource("roughSand")) / 5);
+            res.reapplyModifiers("world", "roughSand");
+            return true;
+        },
+    },
+    shoreNarrowSpace: {
+        handlingTime: "beforeTick",
+        priority: 3,
+        getAction() {
+            if (SharkGame.World.worldType !== "shore") {
+                return "remove";
+            }
+            if (SharkGame.Upgrades.purchased.indexOf("flee") > -1) {
+                return "trigger";
+            }
+            return "pass";
+        },
+        trigger() {
+            SharkGame.flags.sandstorm = {
+                roughSand: 10,
+            };
+        },
+    },
+
+    shoreGiveSeagrass: {
+        handlingTime: "beforeTick",
+        priority: 0,
+        getAction() {
+            return "remove";
+        },
+        trigger() {
+            if (!SharkGame.flags.gaveSeagrass) {
+                SharkGame.flags.gaveSeagrass = true;
+                res.changeResource("seagrass", 50);
+            }
+        },
+    },
+    shoreRaiderRally: { // spore reference, yes
+        handlingTime: "beforeTick",
+        priority: 0,
+        getAction() {
+            if (SharkGame.World.worldType !== "shore") {
+                return "remove";
+            }
+            if (res.getResource("shoreQueller") < 1) {
+                return "trigger";
+            }
+            return "pass";
+        },
+        trigger() {
+            if (!SharkGame.flags.raiderMessage) {
+                SharkGame.flags.raiderMessage = true;
+                log.addMessage("Raiders are stealing your resources. They plunge down from above the water.");
+            }
+            if (!SharkGame.flags.raiders) {
+                SharkGame.flags.raiders = {
+                    fish: -1,
+                    crystal: -0.5,
+                    seagrass: -0.5,
+                    driftwood: -2,
+                };
+            }
+
+            const raiders = SharkGame.ResourceMap.get("specialResourceOne");
+            const predictedTimeUntilNextTick = res.getGameSpeedModifier();
+            if (!raiders.baseIncome) {
+                raiders.baseIncome = {};
+                raiders.income = {};
+            }
+            $.each(SharkGame.flags.raiders, (resourceName, removalRatio) => {
+                if (world.doesResourceExist(resourceName)) {
+                    raiders.baseIncome[resourceName] =
+                        (predictedTimeUntilNextTick * res.getResource(resourceName) * removalRatio) / (1 - predictedTimeUntilNextTick * removalRatio);
+                }
+                res.reapplyModifiers("specialResourceOne", resourceName);
+            });
+            $.each(SharkGame.flags.raiders, (name, ratio) => {
+                if (ratio === 0) {
+                    delete SharkGame.flags.raiders[name];
+                }
+            });
+            return true;
+        },
+    },
+
+    shoreWipeSandstormSand: { // once you get to the narrow place
+        handlingTime: "beforeTick",
+        priority: 0,
+        getAction() {
+            return "remove";
+        },
+        trigger() {
+            if (!SharkGame.flags.ridSand) {
+                SharkGame.flags.ridSand = true;
+                res.changeResource("roughSand", -1000);
+            }
+        },
+    },
+    shoreGiveDriftwood: {
+        handlingTime: "beforeTick",
+        priority: 0,
+        getAction() {
+            return "remove";
+        },
+        trigger() {
+            if (!SharkGame.flags.gaveDriftwood) {
+                SharkGame.flags.gaveDriftwood = true;
+                res.changeResource("driftwood", 10);
+            }
+        },
+    },
+    /* shoreNarrowSpace: {
+        handlingTime: "beforeTick",
+        priority: 3,
+        getAction() {
+            if (SharkGame.World.worldType !== "shore") {
+                return "remove";
+            }
+            if (SharkGame.Upgrades.purchased.indexOf("flee") > -1) {
+                return "trigger";
+            }
+            return "pass";
+        },
+        trigger() {
+            res.applyModifier("planetaryIncome", "roughSand", -0.5);
+            res.clearNetworks();
+            res.buildIncomeNetwork();
+        },
+    },
+    shoreWipeSandstormSand: { // once you get to the narrow place
+        handlingTime: "beforeTick",
+        priority: 0,
+        getAction() {
+            return "remove";
+        },
+        trigger() {
+            if (!SharkGame.flags.ridSand) {
+                SharkGame.flags.ridSand = true;
+                res.changeResource("roughSand", -1000);
+            }
+        },
+    },
+    shoreRaiderRally: { // spore reference, yes
+        handlingTime: "beforeTick",
+        priority: 0,
+        getAction() {
+            if (SharkGame.World.worldType !== "shore") {
+                return "remove";
+            }
+            if (SharkGame.Upgrades.purchased.includes("mudskipperBurrowing")) {
+                return "trigger";
+            }
+            return "pass";
+        },
+        trigger() {
+            if (!SharkGame.flags.raiderMessage) {
+                SharkGame.flags.raiderMessage = true;
+            log.addMessage("Raiders are stealing your resources. They plunge down from above the water.");
+            }
+            if (!SharkGame.flags.raiders) {
+                SharkGame.flags.raiders = {
+                    fish: -1,
+                    crystal: -0.5,
+                    seagrass: -0.5,
+                    driftwood: -2,
+                };
+            }
+
+            const raiders = SharkGame.ResourceMap.get("specialResourceOne");
+            const predictedTimeUntilNextTick = res.getGameSpeedModifier();
+            if (!raiders.baseIncome) {
+                raiders.baseIncome = {};
+                raiders.income = {};
+            }
+            $.each(SharkGame.flags.raiders, (resourceName, removalRatio) => {
+                if (world.doesResourceExist(resourceName)) {
+                    raiders.baseIncome[resourceName] =
+                        (predictedTimeUntilNextTick * res.getResource(resourceName) * removalRatio) / (1 - predictedTimeUntilNextTick * removalRatio);
+                }
+                res.reapplyModifiers("specialResourceOne", resourceName);
+            });
+            $.each(SharkGame.flags.raiders, (name, ratio) => {
+                if (ratio === 0) {
+                    delete SharkGame.flags.raiders[name];
+                }
+            });
+            return true;
+        },
+    },
+    shoreGiveSeagrass: {
+        handlingTime: "beforeTick",
+        priority: 0,
+        getAction() {
+            return "remove";
+        },
+        trigger() {
+            if (!SharkGame.flags.gaveSeagrass) {
+                SharkGame.flags.gaveSeagrass = true;
+                res.changeResource("seagrass", 200);
+            }
+        },
+    },
+    shoreGiveDriftwood: {
+        handlingTime: "beforeTick",
+        priority: 0,
+        getAction() {
+            return "remove";
+        },
+        trigger() {
+            if (!SharkGame.flags.gaveDriftwood) {
+                SharkGame.flags.gaveDriftwood = true;
+                res.changeResource("driftwood", 10);
+            }
+        },
+    }, */
     volcanicEnsureSponge: {
         handlingTime: "afterTick",
         priority: 0,
@@ -294,6 +529,7 @@ SharkGame.Events = {
             }
         },
     },
+
     chaoticClamsGotten: {
         handlingTime: "beforeTick",
         priority: 0,
@@ -466,6 +702,7 @@ SharkGame.Events = {
             return true;
         },
     },
+
     revealBuyButtons: {
         handlingTime: "beforeTick",
         priority: 0,
@@ -515,7 +752,7 @@ SharkGame.Events = {
             if (SharkGame.Lab.findAllAffordableUpgrades().length) {
                 $("#tab-lab").html(`(<strong>!</strong>) ${SharkGame.Lab.tabName}`);
             } else {
-                $("#tab-lab").html(`${SharkGame.Lab.tabName}`);
+                ("#tab-lab").html("{SharkGame.Lab.tabName}");
             }
             return true;
         },

@@ -300,7 +300,9 @@ SharkGame.HomeActions = {
             name: "Study sea apples",
             effect: {
                 resource: {
-                    science: 4,
+                    get science() {
+                        return 4 + 4 * SharkGame.Aspects.beastAndBloom.level;
+                    },
                 },
             },
             cost: [{ resource: "seaApple", costFunction: "constant", priceIncrease: 1 }],
@@ -1881,7 +1883,7 @@ SharkGame.HomeActions = {
             effect: {
                 resource: {
                     get science() {
-                        return 4 * (1 + 0.01 * res.getResource("historian"));
+                        return (4 * SharkGame.Aspects.beastAndBloom.level) + 4 * (1 + 0.01 * res.getResource("historian"));
                     },
                 },
             },
@@ -2623,31 +2625,31 @@ SharkGame.HomeActions = {
             effect: {
                 resource: {
                     get driftwood() {
-                        return SharkGame.Aspects.apotheosis.level > 0 ? SharkGame.Aspects.apotheosis.level * 4 : 1;
+                        return SharkGame.Aspects.apotheosis.level > 0 ? SharkGame.Aspects.apotheosis.level * 4 : 1
                     },
                 },
             },
             cost: {},
             prereq: {
-                upgrade: ["driftwoodAnalysis"],
-            },
+		upgrade: ["driftwoodAnalysis"],
+	    },
             outcomes: [
                 "Caught driftwood!",
-                "Driftwood caught!",
-                "No longer drifting!",
-                "Come down to the ocean, surface bobber!",
-                "Brought down a wide stick.",
-                "Brought down a long stick.",
-                "Brought down a short stick.",
-                "Brought down a sturdy stick.",
-                "Brought down a brittle stick.",
-                "Brought down a flaky stick.",
-                "Brought down a sticky stick.",
-                "Brought down a big stick.",
-                "Brought down a small stick.",
-                "Brought down what used to be a stick.",
-                "Broke a stick.",
-                "Stickman, stickman, beware of the shark!",
+		"Driftwood caught!",
+		"No longer drifting!",
+		"Come down to the ocean, surface bobber!",
+		"Brought down a wide stick.",
+		"Brought down a long stick.",
+		"Brought down a short stick.",
+		"Brought down a sturdy stick.",
+		"Brought down a brittle stick.",
+		"Brought down a flaky stick.",
+		"Brought down a sticky stick.",
+		"Brought down a big stick.",
+		"Brought down a small stick.",
+		"Brought down what used to be a stick.",
+		"Broke a stick.",
+		"Stickman, stickman, beware of the shark!",
             ],
             helpText: "Snap up a piece of driftwood from the water's surface.",
         },
@@ -2657,7 +2659,9 @@ SharkGame.HomeActions = {
             name: "Study seagrass flowers",
             effect: {
                 resource: {
-                    science: 4,
+                    get science() {
+                        return 4 + 4 * SharkGame.Aspects.beastAndBloom.level;
+                    },
                 },
             },
             cost: [{ resource: "seagrass", costFunction: "constant", priceIncrease: 2 }],
@@ -2699,19 +2703,19 @@ SharkGame.HomeActions = {
             },
             outcomes: [
                 "Subjugate the sand!",
-                "Subject the sand to blinding light!",
-                "Burn the sand from existence!",
-                "Rain fiery light upon the grains!",
-                "Crystal, I summon thee!",
-                "Burn the sand, make the crystals!",
-                "Hmmmm-MMMM-mmmm...", // the dark crystal reference -- Three Eels
-                "Flow like waves, then harden like stone!",
+		"Subject the sand to blinding light!",
+		"Burn the sand from existence!",
+		"Rain fiery light upon the grains!",
+		"Crystal, I summon thee!",
+		"Burn the sand, make the crystals!",
+		"Hmmmm-MMMM-mmmm...", // the dark crystal reference -- Three Eels
+		"Flow like waves, then harden like stone!",
             ],
             helpText: "Use an energy-retaining laser to heat the sand into glassy crystal.",
             removedBy: {
                 resource: {
-                    shoreQueller: 1,
-                },
+		    shoreQueller: 1,
+		},
             },
         }, // end of processing code
 
@@ -2925,7 +2929,7 @@ SharkGame.HomeActions = {
                 },
             },
             cost: [
-                { resource: "fish", costFunction: "linear", priceIncrease: 10 },
+                { resource: "crystal", costFunction: "linear", priceIncrease: 10 },
             ],
             max: "mudskipper",
             prereq: {
@@ -2937,13 +2941,13 @@ SharkGame.HomeActions = {
                 "A common mudskipper joins you.",
                 "A Pearse’s mudskipper joins you.",
                 "A great blue spotted mudskipper joins you.",
-                "Wait, that's not a mudskipper, that's just a fish.",
-                // "A mere PEASANT joins you.",
-                // "A mere SERF joins you.",
-                // "A mere SERVANT joins you.",
-                "A mudhopper joins you.",
-                "A mudskipper joins you.",
-                "A mudjumper joins you.",
+		"Wait, that's not a mudskipper, that's just a fish.",
+		// "A mere PEASANT joins you.",
+		// "A mere SERF joins you.",
+		// "A mere SERVANT joins you.",
+		"A mudhopper joins you.",
+		"A mudskipper joins you.",
+		"A mudjumper joins you.",
             ],
             multiOutcomes: [
                 "WOOD! MORE WOOD! BRING US WOOD!",
@@ -2952,12 +2956,12 @@ SharkGame.HomeActions = {
                 "At all times, you must remember that you are repurposed food.",
                 "You are fortunate to serve us! To be spared!",
                 "We won't eat you - so long as you do your job...",
-                "Nervous little things, skittering around.",
-                "Your tiny, toothless little mouths are the perfect tool to bring us wood.",
-                "A school of mudskippers!",
-                "A shoal of mudskippers!",
-                "A swamp of mudskippers! No, that's made up.",
-                "A marsh of mudskippers! That one's made-up too.",
+		"Nervous little things, skittering around.",
+		"Your tiny, toothless little mouths are the perfect tool to bring us wood.",
+		"A school of mudskippers!",
+		"A shoal of mudskippers!",
+		"A swamp of mudskippers! No, that's made up.",
+		"A marsh of mudskippers! That one's made-up too.",
             ],
             helpText: "Liberate a mudskipper from its boring old life and command it to retrieve driftwood for you.",
         }, // end of creature code
@@ -2985,8 +2989,8 @@ SharkGame.HomeActions = {
             ],
             multiOutcomes: [
                 "They await you in flocks.",
-                "They await you in packs.",
-                "They await you in phalanxes.",
+		"They await you in packs.",
+		"They await you in phalanxes.",
                 "They blot out the sun.",
                 "They cast a shadow upon all as they fly.",
                 // "Their presence commands respect from all but us.",
@@ -3013,7 +3017,7 @@ SharkGame.HomeActions = {
                     crystal: 20,
                     shark: 1,
                 },
-                upgrade: ["flee"],
+		upgrade: ["flee"],
             },
             outcomes: [
                 "Doctor Shark, coming right up!",
@@ -3079,7 +3083,8 @@ SharkGame.HomeActions = {
             },
             cost: [
                 { resource: "crab", costFunction: "constant", priceIncrease: 1 },
-                { resource: "seagrass", costFunction: "linear", priceIncrease: 8 },
+  		{ resource: "driftwood", costFunction: "linear", priceIncrease: 2 },
+                // { resource: "seagrass", costFunction: "linear", priceIncrease: 8 },
                 // { resource: "coral", costFunction: "linear", priceIncrease: 4 },
             ],
             max: "stabilizer",
@@ -3087,7 +3092,8 @@ SharkGame.HomeActions = {
                 resource: {
                     crab: 1,
                     // coral: 4,
-                    seagrass: 2,
+                    // seagrass: 2,
+                    driftwood: 5,
                 },
                 upgrade: ["agriculture"],
             },
@@ -3095,15 +3101,16 @@ SharkGame.HomeActions = {
                 "Stabilizer provided!",
                 "Provided stabilizer!",
                 "A stabilizer at work, saving the seabed!",
-                "Steadying the world one crab at a time!",
+		"Steadying the world one crab at a time!",
             ],
             multiOutcomes: [
                 "Consider your seabeds stabilized!",
                 "No more rough sand with these guys around!",
                 "Area One's status: on the job!",
-                "Be brave, crabs, and be proud!",
+		"Be brave, crabs, and be proud!",
             ],
-            helpText: "Provide a crab with seagrass to plant.",
+            // helpText: "Provide a crab with seagrass to plant.",
+            helpText: "Craft tools for a crab to plant seagrass with.",
         },
         getBrood: {
             name: "Form crab brood",
@@ -3143,7 +3150,7 @@ SharkGame.HomeActions = {
         }, // end of breeder code
 
         // MUDSKIPPER JOBS ///////////////////////////
-        getMentor: {
+	getMentor: {
             name: "Train mudskipper mentor",
             effect: {
                 resource: {
@@ -3165,14 +3172,14 @@ SharkGame.HomeActions = {
             outcomes: [
                 "The claw stick's connected to the - pincer stick!",
                 "And that is how you fence in a Shore Queller.",
-                // "Today you'll be learning how to fence in a Seagrass Picker.",
-                "Our lesson today will be how to dance in a Driftwood Snarer.",
-                "Andrew, I'm afraid you suck too much to pilot a Hardbark Smith.",
+		// "Today you'll be learning how to fence in a Seagrass Picker.",
+		"Our lesson today will be how to dance in a Driftwood Snarer.",
+		"Andrew, I'm afraid you suck too much to pilot a Hardbark Smith.",
             ],
             multiOutcomes: [
                 "Brandon! Do NOT amputate your fellow shark- PATRICIA!!! DO NOT LASER THE CRABS-",
                 "Pop quiz! Name the four puppet models and their respective fields.",
-                "I need you all to focus. Your parents aren't paying for you to-- in fact, your parents aren't paying at all!",
+		"I need you all to focus. Your parents aren't paying for you to-- in fact, your parents aren't paying at all!",
             ],
             helpText: "Teach a mudskipper techniques on puppetwork, so that it may pass on its knowledge.",
         }, // end of job code
@@ -3325,7 +3332,7 @@ SharkGame.HomeActions = {
                 "<i>More outcomes will be written soon enough.</i>",
             ],
             multiOutcomes: [
-                "The sharks' forms are sleek; good for swathing the seabed in heat.",
+		"The sharks' forms are sleek; good for swathing the seabed in heat.",
                 "<i>More outcomes will be written soon enough.</i>",
             ],
             helpText: "Put together a sharklike puppet to laser up sand using solar energy.",
@@ -3354,10 +3361,10 @@ SharkGame.HomeActions = {
                 "<i>More outcomes will be written soon enough.</i>",
             ],
             multiOutcomes: [
-                "The mudskippers' fins are wide; good for snaring.",
+		"The mudskippers' fins are wide; good for snaring.",
                 "<i>More outcomes will be written soon enough.</i>",
             ],
-            helpText: "Put together a drifting puppet to catch driftwood in a seagrass net.",
+            helpText: "Put together a wide-finned puppet to catch driftwood in a seagrass net.",
         }, // end of machine code
         getHardbarkSmith: {
             name: "Assemble hardbark smith",
@@ -3369,7 +3376,7 @@ SharkGame.HomeActions = {
             cost: [
                 { resource: "hardbark", costFunction: "linear", priceIncrease: 50 },
                 { resource: "seagrass", costFunction: "linear", priceIncrease: 150 },
-                { resource: "crystal", costFunction: "linear", priceIncrease: 50 },
+		{ resource: "crystal", costFunction: "linear", priceIncrease: 50 },
                 { resource: "crab", costFunction: "constant", priceIncrease: 1 },
             ],
             max: "hardbarkSmith",
@@ -3381,10 +3388,10 @@ SharkGame.HomeActions = {
             },
             outcomes: [
                 "Fix the stick to the hardbark smith.",
-                "Grasp the driftwood, sift the crystal.",
+		"Grasp the driftwood, sift the crystal.",
             ],
             multiOutcomes: [
-                "The crabs have pincers; useful for dipping.",
+		"The crabs have pincers; useful for dipping.",
                 "<i>More outcomes will be written soon enough.</i>",
             ],
             helpText: "Put together a clawed, crablike puppet to coat hardbark in a dish.",
@@ -3414,8 +3421,8 @@ SharkGame.HomeActions = {
             },
             outcomes: [
                 "The Safehold Sentinel moves every tendril, as if it's shaking off numbness.",
-                "The Sentinel's tendrils slowly ripple from the tips to the great crystal crown on its head.",
-                "The Sentinel of the Safehold's tendrils snap taut, and dart around in the tunnel.",
+		"The Sentinel's tendrils slowly ripple from the tips to the great crystal crown on its head.",
+		"The Sentinel of the Safehold's tendrils snap taut, and dart around in the tunnel.",
             ],
             helpText: "Repair the many-tendriled thing looming above the big latch.",
         }, // end of unique code
@@ -3442,8 +3449,8 @@ SharkGame.HomeActions = {
             },
             outcomes: [
                 "The Barrage Braver is still, before slowly rising to its legs.",
-                "The frenzy holds its breath, then releases it as the Braver starts moving.",
-                "The Braver of the Barrage stands on its six legs, and stares at the safehold's entrance.",
+		"The frenzy holds its breath, then releases it as the Braver starts moving.",
+		"The Braver of the Barrage stands on its six legs, and stares at the safehold's entrance.",
             ],
             helpText: "Reconstruct the Barrage Braver of mudskipper tales.",
         }, // end of unique code
@@ -3470,8 +3477,8 @@ SharkGame.HomeActions = {
             },
             outcomes: [
                 "The world seems to strum as the Gatemaster awakens. In the blink of an eye, it looms behind the strange gate and prises it open.",
-                "The ocean feels like it's thrumming as the Gatemaster awakens. Bright light envelops your sight, and the strange gate is open.",
-                "A deep humming resonates across the safehold as the Gatemaster awakens. Wispy, ethereal energy branches off from it, and flows into the gate.",
+		"The ocean feels like it's thrumming as the Gatemaster awakens. Bright light envelops your sight, and the strange gate is open.",
+		"A deep humming resonates across the safehold as the Gatemaster awakens. Wispy, ethereal energy branches off from it, and flows into the gate.",
             ],
             helpText: "Collect the scattered pieces of... whatever this is...",
         }, // end of unique code
@@ -3485,12 +3492,13 @@ SharkGame.HomeActions = {
                 },
             },
             cost: [
-                { resource: "seagrass", costFunction: "constant", priceIncrease: 25 },
-                { resource: "sand", costFunction: "linear", priceIncrease: 50 },
+                { resource: "seagrass", costFunction: "constant", priceIncrease: 10 },
+                { resource: "sand", costFunction: "linear", priceIncrease: 25 },
             ],
             max: "seagrassFarm",
             prereq: {
-                upgrade: ["agriculture"],
+		// upgrade: ["agriculture"],
+                upgrade: ["strategicStabilization"],
             },
             outcomes: [
                 "Seagrass farm constructed, seagrass barn raised.",
@@ -3615,7 +3623,10 @@ SharkGame.HomeActions = {
             name: "Dismantle jellyfish",
             effect: {
                 resource: {
-                    science: 4,
+		    // science: 4,
+                    get science() {
+                        return 4 + 4 * SharkGame.Aspects.beastAndBloom.level;
+                    },
                 },
             },
             cost: [{ resource: "jellyfish", costFunction: "constant", priceIncrease: 1 }],
@@ -3736,7 +3747,7 @@ SharkGame.HomeActions = {
                     ray: 1,
                 },
             },
-            cost: [{ resource: "fish", costFunction: "linear", priceIncrease: 15 }],
+            cost: [{ resource: "fish", costFunction: "linear", priceIncrease: 15, }],
             max: "ray",
             prereq: {
                 resource: {
@@ -4249,9 +4260,11 @@ SharkGame.HomeActions = {
             name: "Study sea apples",
             effect: {
                 resource: {
-                    science: 4,
+                    get science() {
+                        return 4 + 4 * SharkGame.Aspects.beastAndBloom.level;
+                    },
                 },
-            },
+	    },
             cost: [{ resource: "seaApple", costFunction: "constant", priceIncrease: 1 }],
             max: "seaApple",
             prereq: {
@@ -5299,7 +5312,7 @@ SharkGame.HomeActions = {
             effect: {
                 resource: {
                     get science() {
-                        return SharkGame.Upgrades.purchased.includes("supernaturalSeagrass") ? 10 : 1;
+			return SharkGame.Upgrades.purchased.includes("supernaturalSeagrass") ? 10 * SharkGame.Aspects.beastAndBloom.level + 10 : 1 * SharkGame.Aspects.beastAndBloom.level + 1;
                     },
                 },
             },
@@ -5592,517 +5605,6 @@ SharkGame.HomeActions = {
             },
         },
     },
-    chaotic: {
-
-        debugbutton: {},
-
-        catchFish: {
-            name: "Catch fish",
-            effect: {
-                resource: {
-                    get fakeFish() {
-                        return 1;
-                    },
-                },
-            },
-            removedBy: {
-                custom() {
-                    return SharkGame.flags.chaoticGotClam;
-                },
-            },
-            cost: {},
-            prereq: {},
-            outcomes: [
-                "Caught a fis- nevermind.",
-                "You fail to catch a fish.",
-                "The fish slips through your jaws.",
-                "The fish slips past you.",
-                "You catch a fish. Then it escapes from your maw.",
-                "Fishn't",
-                "The fish here feel intangible.",
-            ],
-            helpText: "Use your natural shark prowess to find and catch a fish.",
-        },
-        getClam: {
-            name: "Get clam",
-            effect: {
-                events: ["chaoticClamsGotten"],
-                resource: {
-                    get clam() {
-                        return SharkGame.Aspects.apotheosis.level > 0 ? SharkGame.Aspects.apotheosis.level * 4 : 1;
-                    },
-                },
-            },
-            cost: {},
-            prereq: {
-                resource: {
-                    fakeFish: 3,
-                },
-            },
-            outcomes: [
-                "Got a grooved carpet shell.",
-                "Got a hard clam.",
-                "Got a manila clam.",
-                "Got a soft clam.",
-                "Got an atlantic surf clam.",
-                "Got an ocean quahog.",
-                "Got a pacific razor clam.",
-                "Got a pismo clam.",
-                "Got a geoduck.",
-                "Got an atlantic jackknife clam.",
-                "Got a lyrate asiatic hard clam.",
-                "Got an ark clam.",
-                "Got a nut clam.",
-                "Got a duck clam.",
-                "Got a marsh clam.",
-                "Got a file clam.",
-                "Got a giant clam.",
-                "Got an asiatic clam.",
-                "Got a peppery furrow shell.",
-                "Got a pearl oyster.",
-            ],
-            helpText: "Fetch a clam. Why do we need clams now? Who knows.",
-        },
-
-        pearlConversion: {
-            cost: [
-                {
-                    resource: "clam",
-                    costFunction: "constant",
-                    get priceIncrease() {
-                        if (SharkGame.Upgrades.purchased.includes("highEnergyFusion")) return 1;
-                        return 5;
-                    },
-                },
-            ],
-        },
-
-        catchWisp: {
-            name: "Catch wisp",
-            effect: {
-                resource: {
-                    get wisp() {
-                        return SharkGame.Aspects.apotheosis.level > 0 ? SharkGame.Aspects.apotheosis.level * 4 : 1;
-                    },
-                },
-            },
-            cost: {},
-            prereq: {
-                upgrade: ["sharkoniumBiteGear"],
-            },
-            outcomes: [
-                "Caught what used to be a fish.",
-                "Caught a fish shaped thing.",
-                "It's so nice to be able to finally catch these!",
-                "They're tasteless, but they're still fish... kinda?",
-                "Caught a fragment of potential.",
-                "This feels familiar somehow...",
-                "No escape this time, bud!",
-                "Caught the imprint of a fish.",
-                "Caught a fish.",
-                "These fish are kinda fishy...",
-                "Nothing can escape your maws now!",
-                "More fish-things for the snails to study!",
-                "Caught the memory of a fish.",
-                "Caught an echo.",
-                "Caught the absence of a fish.",
-                "Caught the concept of a fish.",
-                "Caught the fish of a fish.",
-                "Caught the shark of a fish.",
-                "Caught the desire for a fish.",
-                "Caught the potential for a fish.",
-                "Caught the catching of a fish.",
-                "Caught the hunger of a fish.",
-                "Caught the wisp of a fish.",
-                "Caught the &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; of a fish",
-                "Caught the mind of a fish.",
-                "Caught the soul of a fish.",
-                "Caught the body of a fis- nope nevermind.",
-                "Caught the light of a fish.",
-                "Caught the chance of a fish.",
-                "Caught the silhouette of a fish.",
-            ],
-            helpText: "Catch an abstract component of a fish.",
-        },
-        getSnail: {
-            name: "Recruit sea snail",
-            effect: {
-                resource: {
-                    snail: 1,
-                },
-            },
-            cost: [{ resource: "clam", costFunction: "linear", priceIncrease: 5 }],
-            max: "snail",
-            prereq: { upgrade: ["molluskIdentification"] },
-            outcomes: [
-                "A sea snail joins you.",
-                "A bumble bee snail joins you.",
-                "A banded trochus snail joins you.",
-                "A margarita snail joins you.",
-                "A nassarius snail joins you.",
-                "A super tongan nassarius snail joins you.",
-                "A black devil joins you.",
-                "A nerite snail joins you.",
-                "An appleseed snail joins you.",
-                "A blue top snail joins you.",
-                "A channeled top snail joins you.",
-                "A cerith snail joins you.",
-                "An atlantic moon snail joins you.",
-                "A beatic dwarf olive snail joins you.",
-                "A turban snail joins you.",
-                "A california cone snail joins you.",
-                "An abalone snail joins you.",
-                "A carinate dovesnail joins you.",
-                "A zebra turbo snail joins you.",
-                "An astraea turbo snail joins you.",
-                "A chestnut turbo snail joins you.",
-                "A mexican turbo snail joins you.",
-                "A cats eye turbo snail joins you.",
-                "A crown conch joins you.",
-                "A horse conch joins you.",
-                "A fighting conch joins you.",
-                "An orange lip conch joins you.",
-                "A marsh periwinkle joins you.",
-            ],
-            multiOutcomes: [
-                "Some sea snails join you.",
-                "Time for some mollusk mischief!",
-                "Those were, in fact, not a cluster of boulders, but snails!",
-                "An abalone of sea snails!",
-                "Snails! More, more snails!",
-            ],
-            helpText: "Figure out which of these shells are actually snails.",
-        },
-        getTurtle: {
-            name: "Recruit sea turtle",
-            effect: {
-                resource: {
-                    turtle: 1,
-                },
-            },
-            cost: [{ resource: "kelp", costFunction: "linear", priceIncrease: 20 }],
-            max: "turtle",
-            prereq: { upgrade: ["currentContact"] },
-            outcomes: [
-                "A sea turtle joins you.",
-                "A turtle joins you.",
-                "A leatherback sea turtle joins you.",
-                "A loggerhead sea turtle joins you.",
-                "A green sea turtle joins you.",
-                "A flatback sea turtle joins you.",
-                "A hawksbill sea turtle joins you.",
-                "An olive ridley sea turtle joins you.",
-                "A kemp's ridley sea turtle joins you.",
-                "Recruited a sea turtle.",
-            ],
-            multiOutcomes: [
-                "Some sea turtles join you.",
-                "Some turtles have drifted in!",
-                "Our turtles could carry the whole ocean floor upon their shells!",
-                "Is it turtle time? I think it's turtle time.",
-                "A bale of turtles!",
-            ],
-            helpText: "Convince a turtle to do something other then aimless wandering.",
-        },
-
-        // snail jobs
-        getSnailBotanist: {
-            name: "Encourage snail botanist",
-            effect: {
-                resource: {
-                    snailBotanist: 1,
-                },
-            },
-            cost: [
-                { resource: "snail", costFunction: "constant", priceIncrease: 1 },
-                { resource: "clam", costFunction: "linear", priceIncrease: 15 },
-            ],
-            max: "snailBotanist",
-            prereq: { upgrade: ["kelpCuriosity"] },
-            outcomes: [
-                "A snail discovers a new obsession. For kelp.",
-                "Surely kelp can't be THIS interesting, right?",
-                "Once you get them talking, they just don't stop...",
-                "What do the snails get out of this?",
-                "Surely there's science in this.",
-                "The mysteries of the kelp shall be untangled!",
-                "You don't understand what's so interesting about kelp, but you're happy for the snails.",
-                "Their passion for kelp never fails to impress you.",
-            ],
-            multiOutcomes: [
-                "Kelp kelp kelp kelp.",
-                "How do so many snails care about this stuff?",
-                "An army of snails descends upon the kelp.",
-                "Trails of snail slime cover our piles of kelp.",
-                "They shall march upon the kelp with gusto.",
-                "Our snails shall blot out the kelp!",
-            ],
-            helpText: "Encourage a snail to explore their interest in kelp.",
-        },
-
-        getSnailGeologist: {
-            name: "Encourage snail geologist",
-            effect: {
-                resource: {
-                    snailGeologist: 1,
-                },
-            },
-            cost: [
-                { resource: "snail", costFunction: "constant", priceIncrease: 1 },
-                { resource: "sand", costFunction: "linear", priceIncrease: 10 },
-            ],
-            max: "snailGeologist",
-            prereq: { upgrade: ["seabedGeology"] },
-            outcomes: [
-                "A snail eagerly pulls out their rock collection and gets to work.",
-                "This one will be a real rock star, you're sure of it!",
-                "A pair of tiny eyes peer through a crystal.",
-                "Geologist trained and ready to research.",
-                "A snail to study stones!",
-            ],
-            multiOutcomes: [
-                "This type of science rocks.",
-                "They're already conversing with each other about the different types of sand.",
-                "Have you heard about all the different kinds of crystals? Would you like to?",
-                "Did you know that sand is just a bunch of really, really small rocks?",
-            ],
-            helpText: "Help a snail express themselves through the science of rocks.",
-        },
-
-        getSnailMalacologist: {
-            name: "Encourage snail malacologist",
-            effect: {
-                resource: {
-                    snailMalacologist: 1,
-                },
-            },
-            cost: [
-                { resource: "snail", costFunction: "constant", priceIncrease: 1 },
-                { resource: "crystal", costFunction: "linear", priceIncrease: 10 },
-            ],
-            max: "snailMalacologist",
-            prereq: { upgrade: ["biology"] },
-            outcomes: [
-                "It's like introspection, but scientific!",
-                "A snail begins eagerly chattering about the different shapes of shells.",
-                "A snail comes out of its shell to begin researching what happens inside its shell.",
-                "I suppose this will help us?",
-                "Snail science! About snails!",
-            ],
-            multiOutcomes: [
-                "Snails studying snails studying snails.",
-                "Just how much is there to learn about snails?",
-                "We're going to have an overabundance of 'Cool Snail Facts' before long.",
-                "What makes a snail, a snail?",
-                "The Snailoboros grows.",
-            ],
-            helpText: "Help a snail find their inner self.",
-        },
-
-        // turtle jobs
-        getTurtleLocator: {
-            name: "Assign turtle locator",
-            effect: {
-                resource: {
-                    turtleLocator: 1,
-                },
-            },
-            cost: [
-                { resource: "turtle", costFunction: "constant", priceIncrease: 1 },
-                { resource: "kelp", costFunction: "linear", priceIncrease: 100 },
-            ],
-            max: "turtleLocator",
-            prereq: { upgrade: ["turtleBiology"] },
-            outcomes: [
-                "About time you cared about your young.",
-                "A turtle is off to find their (hopefully alive) child!",
-                "A turtle is off to be the father they never had!",
-                "A reluctant turtle goes off to face the consequences of their actions.",
-                "A turtle is off to be the mother they never had!",
-                "Dad's finally comming home with the kelp.",
-            ],
-            multiOutcomes: [
-                "Swarms of turtles travel against the current in search of their children.",
-                "A group of turtles ponder over kelp maps, locating the beaches where their eggs were laid.",
-                "Why does this process have to be this complicated anyways?",
-                "The baby turtles found don't seem annoyed about their abandonment. You don't understand why.",
-                "None of them are winning parent of the year, that's for sure.",
-            ],
-            helpText: "Convince a turtle to care about their children.",
-        },
-        getTurtleTransporter: {
-            name: "Organize turtle transporter",
-            effect: {
-                resource: {
-                    turtleTransporter: 1,
-                },
-            },
-            cost: [
-                { resource: "turtle", costFunction: "constant", priceIncrease: 1 },
-                { resource: "kelp", costFunction: "linear", priceIncrease: 500 },
-                { resource: "crystal", costFunction: "linear", priceIncrease: 25 },
-            ],
-            max: "turtleTransporter",
-            prereq: { upgrade: ["hyperfixationCommunication"] },
-            outcomes: [
-                "Route set and ready!",
-                "This should speed things up.",
-                "Turtle equipped and ready to swim.",
-                "I wonder what hyperfixations the snails will blush about to this one.",
-                "A snail is about to experience speeds previously unknown to them.",
-            ],
-            multiOutcomes: [
-                "Ah, the wonders of public transportation!",
-                "Look out for traffic.",
-                "The currents become even more congested.",
-                "We'll need more bus stops at this rate!",
-                "Look two ways before crossing the seabed.",
-            ],
-            helpText: "Get a turtle ready to help transport snails around.",
-        },
-        getTurtleHarmonizer: {
-            name: "Train turtle harmonizer",
-            effect: {
-                resource: {
-                    turtleHarmonizer: 1,
-                },
-            },
-            cost: [
-                { resource: "turtle", costFunction: "constant", priceIncrease: 1 },
-                { resource: "kelp", costFunction: "linear", priceIncrease: 250 },
-                { resource: "coral", costFunction: "linear", priceIncrease: 100 },
-            ],
-            max: "turtleHarmonizer",
-            prereq: { upgrade: ["tuningForks"] },
-            outcomes: [
-                "Turtle: harmonized.",
-                "Harmonizer ready to harmonize.",
-                "Tunning turtle, now traveling.",
-                "Oh, that one might be tone deaf.",
-                "Trained and ready to sing!",
-            ],
-            multiOutcomes: [
-                "Why did we give them coral helmets again?",
-                "Music courses have been completed.",
-                "The ocean is awash with positive vibrations.",
-                "The sound of humming permeates the ocean.",
-                "The ocean's alive with the sound of music!",
-            ],
-            helpText: "Train a turtle in the ways of music.",
-        },
-
-        transmuteSharkonium: {
-            outcomes: [
-                "Transmutation destination!",
-                "Transmutation rejuvenation!",
-                "Transmogrification revelation!",
-                "Transformation libation!",
-                "Transfiguration nation! ...wait.",
-                "Sharkonium arise!",
-                "Arise, sharkonium!",
-                "More sharkonium!",
-                "The substance that knows no name! Except the name sharkonium!",
-                "The substance that knows no description! It's weird to look at.",
-                "The foundation of a modern sh- uh... snail frenzy!",
-            ],
-        },
-
-        getCrystalMiner: {},
-
-        getSandDigger: {},
-
-        getAutoTransmuter: {},
-
-        getEcho: {
-            name: "Bind echo",
-            effect: {
-                resource: {
-                    echo: 1,
-                },
-            },
-            cost: [
-                { resource: "wisp", costFunction: "linear", priceIncrease: 5 },
-                { resource: "sharkonium", costFunction: "constant", priceIncrease: 100 },
-            ],
-            max: "echo",
-            prereq: { upgrade: ["sharkoniumHarnesses"] },
-            outcomes: [
-                "An echo returns to their senses.",
-                "Bound an echo.",
-                "Anchored an echo to reality",
-                "They will need some time to adjust to their new minds.",
-                "A singular multitude.",
-                "A... shark joins you?",
-                "A... ray joins you?",
-                "A... crab joins you?",
-                "Potential harnessed.",
-                "Countless voices emerge from the echo.",
-                "They do not understand what they are. We don't understand either.",
-                "A turtle recognizes this one, but they're different now.",
-                "Do they want to be bound?",
-                "They thank you and curse you in the same breath.",
-            ],
-            multiOutcomes: [
-                "A multitude of multitudes.",
-                "Their smiling faces are unfamiliar, yet sorrowful.",
-                "A typhoon of possibilities joins you.",
-                "Forever echoing out into infinity.",
-                "Who will they be today?",
-            ],
-            helpText: "Build a harness able to somewhat pull faded sealife back to reality.",
-        },
-
-        echoShiftShark: {
-            name: "Shift echos into sharks",
-            effect: {
-                events: ["chaoticEchoShiftShark"],
-            },
-            cost: {},
-            prereq: {
-                upgrade: ["echoShifting"],
-            },
-            outcomes: ["Echos shifted into sharks."],
-            helpText: "Switch echo production to that of sharks.",
-            getSpecialTooltip() {
-                const text = `CURRENT ECHO FORM: ${SharkGame.flags.echoShiftShark ? "SHARK" : SharkGame.flags.echoShiftRay ? "RAY" : "CRAB"}`;
-                return sharktext.boldString(text);
-            },
-        },
-
-        echoShiftRay: {
-            name: "Shift echos into rays",
-            effect: {
-                events: ["chaoticEchoShiftRay"],
-            },
-            cost: {},
-            prereq: {
-                upgrade: ["echoShifting"],
-            },
-            outcomes: ["Echos shifted into rays."],
-            helpText: "Switch echo production to that of rays.",
-            getSpecialTooltip() {
-                const text = `CURRENT ECHO FORM: ${SharkGame.flags.echoShiftShark ? "SHARK" : SharkGame.flags.echoShiftRay ? "RAY" : "CRAB"}`;
-                return sharktext.boldString(text);
-            },
-        },
-
-        echoShiftCrab: {
-            name: "Shift echos into crabs",
-            effect: {
-                events: ["chaoticEchoShiftCrab"],
-            },
-            cost: {},
-            prereq: {
-                upgrade: ["echoShifting"],
-            },
-            outcomes: ["Echos shifted into crabs."],
-            helpText: "Switch echo production to that of crabs.",
-            getSpecialTooltip() {
-                const text = `CURRENT ECHO FORM: ${SharkGame.flags.echoShiftShark ? "SHARK" : SharkGame.flags.echoShiftRay ? "RAY" : "CRAB"}`;
-                return sharktext.boldString(text);
-            },
-        },
-    },
 };
 
 SharkGame.HomeActionCategories = {
@@ -6114,7 +5616,7 @@ SharkGame.HomeActionCategories = {
 
     basic: {
         name: "Basic",
-        actions: ["catchFish", "debugbutton", "prySponge", "prySponge2", "getClam", "getJellyfish", "catchWisp", "getDriftwood"/* , "getSeagrass" */],
+        actions: ["catchFish", "debugbutton", "prySponge", "prySponge2", "getClam", "getJellyfish", "getDriftwood"/* , "getSeagrass" */],
     },
 
     frenzy: {
@@ -6133,9 +5635,6 @@ SharkGame.HomeActionCategories = {
             "getSquid",
             "getUrchin",
             "getBillfish",
-            "getSnail",
-            "getTurtle",
-            "getEcho",
             "getMudskipper",
             "getCaracara",
         ],
@@ -6172,11 +5671,6 @@ SharkGame.HomeActionCategories = {
             "getBillfishExplorer",
             "getBillfishMechanic",
             "getStormgoer",
-            "getSnailBotanist",
-            "getSnailGeologist",
-            "getSnailMalacologist",
-            "getTurtleTransporter",
-            "getTurtleHarmonizer",
             "getMentor",
             "getConnoisseur",
             "getStabilizer",
@@ -6198,7 +5692,6 @@ SharkGame.HomeActionCategories = {
             "getCollective",
             "getSpawner",
             "getBillfishPair",
-            "getTurtleLocator",
             "getBurrow",
         ],
     },
@@ -6223,11 +5716,8 @@ SharkGame.HomeActionCategories = {
             "toggleAutoSmelt",
             "smeltPorite",
             "seagrassToScience",
-            "echoShiftShark",
-            "echoShiftRay",
-            "echoShiftCrab",
             "coatHardbark",
-            "sandConversion",
+	    "sandConversion",
         ],
     },
 
@@ -6271,13 +5761,13 @@ SharkGame.HomeActionCategories = {
     places: {
         name: "Places",
         actions: [
-            "getSpongeFarm",
-            "getCoralFarm",
-            // "getShoreCoralFarm",
-            "getSeagrassFarm",
-            "getExchangeStation",
-            // "getReceiverNode",
-        ],
+	    "getSpongeFarm",
+	    "getCoralFarm",
+	    // "getShoreCoralFarm",
+	    "getSeagrassFarm",
+	    "getExchangeStation",
+	    // "getReceiverNode",
+	],
     },
 
     unique: {

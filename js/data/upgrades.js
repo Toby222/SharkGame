@@ -5829,26 +5829,26 @@ SharkGame.Upgrades = {
                 },
             },
         },
-	    strategicStabilization: {
-	        name: "Strategic Stabilization",
-	        desc: "Having crabs plant seagrass is nice, but we're struggling to remember where we planted it.",
-	        researchedMessage: "We told the crabs to plant their seagrass in one spot, and it started growing a lot better. Turns out that planting it on softer sand is beneficial!",
-	        effectDesc: "We can now put a bunch of seagrass and sand together in a pile to make a seagrass farm. More seagrass!",
-	        cost: {
-		        science: 6000,
+        strategicStabilization: {
+            name: "Strategic Stabilization",
+            desc: "Having crabs plant seagrass is nice, but we're struggling to remember where we planted it.",
+            researchedMessage: "We told the crabs to plant their seagrass in one spot, and it started growing a lot better. Turns out that planting it on softer sand is beneficial!",
+            effectDesc: "We can now put a bunch of seagrass and sand together in a pile to make a seagrass farm. More seagrass!",
+            cost: {
+                science: 6000,
                 sand: 2500,
-		        seagrass: 1000,
+                seagrass: 1000,
             },
-	        effect: {
+            effect: {
                 incomeMultiplier: {
                     stabilizer: 2,
                 },
             },
-	        required: {
+            required: {
                 upgrades: ["agriculture"],
-		        seen: ["stabilizer"]
+                seen: ["stabilizer"],
             },
-	    },
+        },
         sunObservation: {
             name: "Sun Observation",
             desc: "We must determine what is with the very bright orb in the sky above the water.",

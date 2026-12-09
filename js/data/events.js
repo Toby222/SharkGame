@@ -208,7 +208,7 @@ SharkGame.Events = {
         },
     },
 
-        shoreWipeSandstormSand: { // once you get to the narrow place
+    shoreWipeSandstormSand: { // once you get to the narrow place
         handlingTime: "beforeTick",
         priority: 0,
         getAction() {
@@ -752,7 +752,7 @@ SharkGame.Events = {
             if (SharkGame.Lab.findAllAffordableUpgrades().length) {
                 $("#tab-lab").html(`(<strong>!</strong>) ${SharkGame.Lab.tabName}`);
             } else {
-                ("#tab-lab").html(`{SharkGame.Lab.tabName}`);
+                ("#tab-lab").html("{SharkGame.Lab.tabName}");
             }
             return true;
         },
@@ -952,4 +952,3 @@ SharkGame.Events = {
         },
     },
 };
-

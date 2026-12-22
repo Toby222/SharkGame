@@ -585,23 +585,22 @@ SharkGame.HomeMessages = {
                 message: "The gate hums to life, slowly siphoning the lingering chaos energy from the water. A turtle swims up to you, thanking you and the snails for not giving up. You're unsure how to respond.",
             },
         ],
-
         shore: [
             {
                 name: "shore-default",
                 message: "Rough, jagged sand pelts and rakes your skin, and the water's surface is painfully low.",
             },
-            {
-                name: "shore-sand-one",
-                unlock: { totalResource: { roughSand: 50 } },
-                message: "Agony. Pain. There's so much, and it all hurts.",
-            },
-            {
-                name: "shore-sand-doom",
-                unlock: { totalResource: { roughSand: 250 } },
-                message: "A raging world's wrath. You feel it all.<br><span class='smallDesc'>...is that light...?</span>",
-                // it's calling...
-            },
+	    {
+		name: "shore-sand-one",
+		unlock: { totalResource: { roughSand: 50 } },
+		message: "Agony. Pain. There's so much, and it all hurts.",
+	    },
+	    {
+		name: "shore-sand-doom",
+		unlock: { totalResource: { roughSand: 250 } },
+		message: "A raging world's wrath. You feel it all.<br><span class='smallDesc'>...is that light...?</span>",
+		// it's calling...
+	    },
             {
                 name: "shore-sandstorm-escape-attempt",
                 unlock: { upgrade: ["flee"] }, // used to be "justPushFurtherLol"
@@ -642,76 +641,77 @@ SharkGame.HomeMessages = {
                 unlock: { upgrade: ["puppetAssembly"] },
                 message: "The frenzy move the puppets from within. They are nothing like our shark machines. It is lifelike. Glitchless. But primitive.",
             },
-            {
-                name: "shore-tunnel",
-                unlock: { upgrade: ["fixModels"] },
-                message: "News of a long tunnel, hidden away in the eastern area, has been brought.<br>'Where does it lead?' whispers the frenzy.",
+	    {
+		name: "shore-caracaras",
+		unlock: { upgrade: ["newRaiderTruce"], totalResource: { caracara: 5 } },
+		message: "The caracaras are cold and aloof. They act haughty to us, with no emotion in their eyes.",
             },
             {
-                name: "shore-dead-sentinel",
-                unlock: { upgrade: ["exploration"] },
-                message: "The tunnel is dark and cold, but safe. Above the gate looms a large, many-tendriled being in disrepair.",
+		name: "shore-tunnel",
+		unlock: { upgrade: ["fixModels"] },
+		message: "News of a long tunnel, hidden away in the eastern area, has been brought.<br>'Where does it lead?' whispers the frenzy.",
             },
-            {
-                name: "shore-alive-sentinel",
-                unlock: { totalResource: { safeholdSentinel: 1 } },
-                message: "The sentinel stirs. And it lashes out at the rough sand, nimbly snaring each grain in its tendrils.<br>It speaks of a safehold beyond the latch.",
+	    {
+		name: "shore-dead-sentinel",
+		unlock: { upgrade: ["exploration"] },
+		message: "The tunnel is dark and cold, but safe. Above the gate looms a large, many-tendriled being in disrepair.",
             },
-            {
-                name: "shore-safehold",
-                unlock: { upgrade: ["farExploration"] },
-                message: "The safehold is large, yet warm, and the ruins of a large town lie derelict.<br>The only danger is the raiders that dive from above.",
-            },
-            {
-                name: "shore-caracaras",
-                unlock: { upgrade: ["raiderTruce"], totalResource: { caracara: 5 } },
-                message: "The caracaras are cold and aloof. They act haughty to us, with no emotion in their eyes.",
+	    {
+		name: "shore-alive-sentinel",
+		unlock: { totalResource: { safeholdSentinel: 1 } },
+		message: "The sentinel stirs. And it lashes out at the rough sand, nimbly snaring each grain in its tendrils.<br>It speaks of a safehold beyond the latch.",
+	    },
+	    {
+		name: "shore-safehold",
+		unlock: { upgrade: ["farExploration"] },
+		message: "The safehold is large, yet warm, and the ruins of a large town lie derelict.<br>The only danger is the raiders that dive from above.",
             },
             {
                 name: "shore-puppets-taught",
                 unlock: { upgrade: ["puppetTeaching"] },
                 message: "So many tricks. So many techniques. The puppets have become versatile tools fast.",
             },
-            {
-                name: "shore-actually-safe-safehold",
-                unlock: { upgrade: ["crystalTalons"] },
-                message: "oooh oooh recylcer and gate woooh",
-            },
-            {
-                name: "shore-connoisseurs",
-                unlock: { totalResource: { connoisseur: 5 } },
-                message: "oooh connoisseurs oooooh",
-            },
-            {
-                name: "shore-exchange-platform",
-                unlock: { totalResource: { exchangeStation: 5 } },
-                message: "bustling hubs etc.",
+	    {
+		name: "shore-actually-safe-safehold",
+		unlock: { upgrade: ["recyclerDiscovery"] },
+		message: "oooh oooh recylcer and gate woooh",
+	    },
+
+	    {
+		name: "shore-connoisseurs",
+		unlock: { totalResource: { connoisseur: 5 } },
+		message: "oooh connoisseurs oooooh",
+	    },
+	    {
+		name: "shore-exchange-platform",
+		unlock: { totalResource: { exchangeStation: 5 } },
+		message: "bustling hubs etc.",
             },
             {
                 name: "shore-barrage-braver",
                 unlock: { totalResource: { barrageBraver: 1 } },
                 message: "oooh oooh the braver is making its way out",
             },
-            {
-                name: "shore-first-log",
-                unlock: { upgrade: ["firstLog"] },
-                message: "SINCE-TRAVEL-START-NO-ERROR-NOR-ABBERATION-SAW. SAND-HURT-SIGHT-OBSCURED. DIRECTION-MINE-THICKEST-PART-EYE-OF-STORM.",
-            },
-            {
-                name: "shore-second-log",
-                unlock: { upgrade: ["secondLog"] },
-                message: "FLURRY-SAND-MORE-POWER-THAN-BEFORE. HARD-TO-MOVE. CARAPACE-PROTECT-ME-WELL. VAGUE-OUTLINE-IN-EYE-OF-STORM-SEEN. OUTLINE-SILENT-BUT-MOVE. I-TALK-TO-IT.",
-            },
-            {
-                name: "shore-gatemaster",
-                unlock: { totalResource: { gatemasterPuppet: 1 } },
-                message: "The faceless, silent Gatemaster pulses and throbs with energy. Raw, ethereal energy.<br>Is it looking at you?",
-            },
-            {
-                name: "shore-third-log",
-                unlock: { upgrade: ["thirdLog"] },
-                message: "SIBLING-SORROW. SIBLING-NOT-WANT-STORM-MAKE. SIBLING-WANT-STOP-BUT-CANNOT. I-MAKE-SIBLING-SILENT. SIBLING-THANK-ME. I-ALONE-NOW. ALONE.",
-            },
+	    {
+		name: "shore-first-log",
+		unlock: { upgrade: ["firstLog"] },
+		message: "SINCE-TRAVEL-START-NO-ERROR-NOR-ABBERATION-SAW. SAND-HURT-SIGHT-OBSCURED. DIRECTION-MINE-THICKEST-PART-EYE-OF-STORM.",
+	    },
+	    {
+		name: "shore-second-log",
+		unlock: { upgrade: ["secondLog"] },
+		message: "FLURRY-SAND-MORE-POWER-THAN-BEFORE. HARD-TO-MOVE. CARAPACE-PROTECT-ME-WELL. VAGUE-OUTLINE-IN-EYE-OF-STORM-SEEN. OUTLINE-SILENT-BUT-MOVE. I-TALK-TO-IT.",
+	    },
+	    {
+		name: "shore-gatemaster",
+		unlock: { totalResource: { gatemasterPuppet: 1 } },
+		message: "The faceless, silent Gatemaster pulses and throbs with energy. Raw, ethereal energy.<br>Is it looking at you?",
+	    },
+	    {
+		name: "shore-third-log",
+		unlock: { upgrade: ["thirdLog"] },
+		message: "SIBLING-SORROW. SIBLING-NOT-WANT-STORM-MAKE. SIBLING-WANT-STOP-BUT-CANNOT. I-MAKE-SIBLING-SILENT. SIBLING-THANK-ME. I-ALONE-NOW. ALONE.",
+	    },
         ],
         /* stone: [
             {
@@ -736,7 +736,7 @@ SharkGame.HomeMessages = {
             {
                 name: "stone-sand",
                 unlock: { totalResource: { sand: 15 } },
-                message: "At last. Sand. Yellow and fine, it swirls around as fluidly as water, and is wondrously soft. At last.",
+                message: "Sand. Yellow and fine, it swirls around as fluidly as water, and is wondrously soft.",
             },
         ], */
     },

@@ -93,10 +93,14 @@ SharkGame.FunFacts = {
         tempestuous: {
             messages: ["'Tempestuous' does not mean stormy. It means emotionally turbulent. But it's close enough."],
         },
+        chaotic: {
+            messages: ["In the original game, the Chaotic ocean's gimmick was a constant world-supplied income of frenzy members and deduction of other stuff.<br>It was weird."],
+        },
     },
 
     resourceBased: {
-        // add fish facts at some point
+        fish: ["To put on a burst of speed, fish curl their bodies into a C-shape and thrash their tails once or twice to thrust themselves forward."],
+        // i added a fish fact! -- Three Eels
         shark: [
             "There are many species of sharks that investigate things with their mouths. This can end badly for the subject of investigation.",
             "There have been social behaviours observed in lemon sharks, and evidence that suggests they prefer company to being alone.",
@@ -286,6 +290,11 @@ SharkGame.FunFacts = {
             "Machine-brain interfaces, such as the ones used by lobsters, actually already exist.",
             "While the first machine-brain interface was created by the science shark team, in the real world, it was developed by brazilian scientist 'Miguel Niconelis'.",
             "Machine-brain interfaces are normally done without any surgery, but the lobsters thought it looked cooler to jam the wires in their skulls.",
+        ],
+        snail: ["The growth of a sea snail's shell depends on factors such as the water depth, temperature, and oxygen level, as well as how much there is to eat."],
+        turtle: [
+            "Turtles are evolutionarily very old. Their history spans back to the age of the dinosaurs.",
+            "A turtle's shell is actually part of its skeleton, made up of around 50 bones.",
         ],
 
     },

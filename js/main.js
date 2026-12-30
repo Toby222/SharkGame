@@ -908,6 +908,9 @@ SharkGame.Button = {
 };
 
 SharkGame.Changelog = {
+    "<a href='https://github.com/Toby222/SharkGame'>New Frontiers</a> patch 20261230b": [
+        "Added a bunch more missing sprites courtesy of Biggest-Brian",
+    ],
     "<a href='https://github.com/Toby222/SharkGame'>New Frontiers</a> patch 20261230a": [
         "Added a new button on the titlebar that throws a bad pun into the log. You're welcome. <i>[toots clown horn]</i>",
         "Reworked the skip world and reset progress buttons on the titlebar to pull up a box in-game instead of a browser pop-up.",

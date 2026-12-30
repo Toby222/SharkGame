@@ -1,8 +1,5 @@
-// this puns.js is a wip. it runs on the facts.js code so there's most likely going to be bugs. --ThreeEels
-// suggested by base4 (spencers145) in 2021, initiated by ThreeEels in Jan 2026.
-
 SharkGame.Puns = {
-    dilutedResources: ["shark", "ray", "crab", "fish"],
+    dilutedResources: ["shark", "ray", "crab", "fish"], // analogous to facts, show these less often outside of start
 
     showPun() {
         log.addMessage(this.getPun());
@@ -57,7 +54,7 @@ SharkGame.Puns = {
             }
             return pool;
         } else {
-            return ["Pun: <i>New puns are unlocked with new resources. Keep playing to unlock some!</i>"];
+            return [sharktext.boldString("Pun: ") + "<i>New puns are unlocked with new resources. Keep playing to unlock some!</i>"];
         }
     },
 
@@ -120,7 +117,7 @@ SharkGame.Puns = {
     },
 
     default: [
-        "This puns system was based off of the facts system.<br>That's it. There's no punchline to this.",
+        "This puns system was based off of the fun facts system.<br>That's it. There's no punchline to this.",
         "A lot of these puns are community-contributed from the Discord server. Pretty much anyone can submit a pun if they're there!",
     ],
 };

@@ -73,10 +73,11 @@ SharkGame.Puns = {
             "Clownfish aren't popular. They taste funny.",
             "Efficiency? Yeah, that's where the fish usually is.",
             "Why was the jackfish fined so harshly? Weeks of unpaid pike-ing tickets.",
+            "Don’t make a fountain out of a sole hill. It never ends well.",
         ],
         // The hogfish rooted around the sand, uncovering its target. “You’re under awrasst!” he shouted.
         // “Please! I’m a single fish with a fish family to feed!” exclaimed the snail thief, “A fish child! A catfish, a dogf-“
-        // “Stop refishting!!” responded the offisher, as he unloaded 28 rounds into the slippery d**k point blank with extreme prejudice.
+        // “Stop refishting!!” responded the offisher, as he unloaded 28 rounds into the slippery fella point blank with extreme prejudice.
         // -- courtesy of Morally Unethical
         sand: [
             "No matter who's dead, the seafloor always sands its regards.",
@@ -106,6 +107,9 @@ SharkGame.Puns = {
         ],
         billfish: [
             "To a shark, a nose-spear would be quite unwieldy. The billfish say it's great. They have a point.",
+        ],
+        turtle: [
+            "The leatherback still remembers her days in a band. She played the tortuba.",
         ],
         /* caracara: [
             "A caracara got scammed of all her fish. She never knew she could be so gull-ible.", // this actually doesn't work as caracaras are falcons, not gulls -- Three Eels

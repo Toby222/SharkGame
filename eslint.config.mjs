@@ -1,12 +1,13 @@
-import neostandard from "neostandard";
+import { defineConfig } from "eslint/config";
+import { neostandard, defaultFilePatterns, plugins } from "neostandard";
 import jsPlugin from "@eslint/js";
+import globals from "globals";
 
-export default [
+export default defineConfig([
     jsPlugin.configs.recommended,
-    neostandard.plugins.promise.configs["flat/recommended"],
+    plugins.promise.configs["flat/recommended"],
     ...neostandard({
         semi: true,
-        ignores: ["js/lib/**/*", ".pnp*"],
         env: ["browser", "commonjs", "worker", "jquery", "es2021"],
         globals: {
             /* eslint-disable id-length */
@@ -37,6 +38,46 @@ export default [
         },
     }),
     {
+        files: [...defaultFilePatterns.all],
+        plugins: {
+            "@stylistic": neostandard.plugins["@stylistic"],
+        },
+        languageOptions: {
+            ecmaVersion: 2026,
+            globals: {
+                ...globals.browser,
+                ...globals.commonjs,
+                ...globals.worker,
+                ...globals.jquery,
+                ...globals.es2027,
+
+                /* eslint-disable id-length */
+                _: "readonly",
+                ascii85: "readonly",
+                pako: "readonly",
+                SharkGame: "readonly",
+                Decimal: "readonly",
+                DecimalHalfRound: "readonly",
+                panzoom: "readonly",
+
+                res: "readonly",
+                main: "readonly",
+                rec: "readonly",
+                gateway: "readonly",
+                stats: "readonly",
+                world: "readonly",
+                home: "readonly",
+                tree: "readonly",
+                log: "readonly",
+                mem: "readonly",
+                sharktext: "readonly",
+                sharkmath: "readonly",
+                sharkcolor: "readonly",
+                sharkmisc: "readonly",
+                sharktime: "readonly",
+                cad: "readonly",
+            },
+        },
         rules: {
             "no-unused-vars": [
                 "error",
@@ -60,4 +101,7 @@ export default [
             "@stylistic/space-before-function-paren": ["error", { anonymous: "always", named: "never", asyncArrow: "always" }],
         },
     },
-];
+    {
+        ignores: ["js/lib/**/*", ".pnp*", "js/lib/*.min.js"],
+    },
+]);

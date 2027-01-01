@@ -5257,7 +5257,7 @@ SharkGame.Upgrades = {
             cost: { },
             required: { },
             effect: { },
-            events: [],
+	    events: [],
         }, */
         /// ///// BASICS /////////////////////////////
         flee: {
@@ -5268,7 +5268,7 @@ SharkGame.Upgrades = {
             cost: {
                 fish: 250,
             },
-            events: ["shoreGiveSeagrass", "shoreNarrowSpace", "shoreWipeSandstormSand"],
+            // events: ["shoreGiveSeagrass", "shoreNarrowSpace", "shoreWipeSandstormSand"],
         },
         crystalBite: {
             name: "Crystal Bite-Gear",
@@ -5346,7 +5346,7 @@ SharkGame.Upgrades = {
                 },
             },
         },
-        fleeBarrage: {
+    	fleeBarrage: {
             name: "Flee Barrage",
             desc: "Forget the tools, this sandstorm will kill us all. We need to leave.",
             researchedMessage: "No. No, no, no. There must be an exit. There must be!",
@@ -5357,11 +5357,11 @@ SharkGame.Upgrades = {
                 scientist: 3,
             },
             required: {
-            upgrades: ["crystalContainer"],
+        	upgrades: ["crystalContainer"],
             },
             effect: {},
         },
-        justPushFurtherLol: {
+    	justPushFurtherLol: {
             name: "Our Only Choice...",
             desc: "...is to push forward.",
             researchedMessage: "It worked. It worked. I can't believe it.",
@@ -5423,7 +5423,7 @@ SharkGame.Upgrades = {
             effect: {
                 incomeMultiplier: {
                     scientist: 2,
-                    crab: 2,
+		    crab: 2,
                 },
             },
         },
@@ -5451,7 +5451,7 @@ SharkGame.Upgrades = {
             },
             required: {
                 upgrades: ["sunObservation"],
-                seen: ["caracara"],
+		seen: ["caracara"],
             },
         },
 
@@ -5463,7 +5463,7 @@ SharkGame.Upgrades = {
             effectDesc:
                 "Sharks are twice as effective, and nurse sharks can be bought. Did you know shark eggs don't actually form just because a shark wills them to exist?",
             cost: {
-                science: 600,
+                science: 25000,
             },
             required: {
                 upgrades: ["underwaterChemistry", "agriculture"],
@@ -5482,7 +5482,7 @@ SharkGame.Upgrades = {
             effectDesc:
                 "Crabs and stabilizer crabs are four and two times as effective, respectively, and crab broods are available. Crabs are alright but they are also sort of terrifying and weird. Good thing they're on our side!",
             cost: {
-                science: 3500,
+                science: 30000,
                 seagrass: 1750,
             },
             required: {
@@ -5515,11 +5515,11 @@ SharkGame.Upgrades = {
             researchedMessage: "Strange. So apparently, these fish can now dig burrows to flail around in and lay eggs. Whose idea was this?",
             effectDesc: "Mudskipper burrows can now be dug, and the mudskippers themselves work twice as fast. Time to get on with other things.",
             cost: {
-                fish: 5,
-                sand: 5,
+                fish: 75000,
+                sand: 500,
             },
             required: {
-                upgrades: ["mudskipperContact", "biology"],
+                upgrades: ["crystalArmour", "biology"],
                 seen: ["mudskipper", "sand"],
             },
             effect: {
@@ -5527,6 +5527,7 @@ SharkGame.Upgrades = {
                     mudskipper: 2,
                 },
             },
+	    // events: ["shoreRaiderRally"],
         }, // takes place in very narrow place
 
         /// ///// SHARKONIUM AND HARDBARK LINES //////
@@ -5568,7 +5569,7 @@ SharkGame.Upgrades = {
             },
             required: {
                 upgrades: ["automation"],
-                seen: ["fishMachine", "crystalMiner"/* , "sandDigger" *//* ],
+                seen: ["fishMachine", "crystalMiner"/* , "sandDigger"*//*],
             },
             effect: {
                 incomeMultiplier: {
@@ -5606,13 +5607,13 @@ SharkGame.Upgrades = {
             researchedMessage: "Hardbark can now be made...it's just as primitive as they are. It's literal driftwood coated in crystal.",
             effectDesc: "Hardbark can now be crafted via the ridiculously simple process of coating driftwood in molten crystal. Pathetic.",
             cost: {
-                science: 5,
-                crystal: 5,
-                driftwood: 1,
+                science: 50000,
+                crystal: 250,
+                driftwood: 150,
             },
             required: {
-                upgrades: ["mudskipperContact"/*, "transmutation" */],
-                seen: ["driftwood", "crystal"/*, "sharkonium" */],
+                upgrades: ["mudskipperContact", "newRaiderTruce"],
+                seen: ["driftwood", "crystal"/*, "sharkonium"*/],
             },
             // effect: { },
         },
@@ -5672,9 +5673,9 @@ SharkGame.Upgrades = {
                     shoreQueller: 100,
                     hardbarkSmith: 100,
                 },
-                // addRoughSandIncome: {
-                //     shoreQueller: -0.0002,
-                // },
+		// addRoughSandIncome: {
+		//     shoreQueller: -0.0002,
+		// },
             },
         }, // takes place in the safehold
 
@@ -5705,7 +5706,7 @@ SharkGame.Upgrades = {
                 junk: 1e6,
             },
             required: {
-                upgrades: ["recyclerDiscovery"],
+                upgrades: [/*"iterativeDesign",*/ "recyclerDiscovery"],
             },
         }, // takes place in the safehold
 
@@ -5736,12 +5737,12 @@ SharkGame.Upgrades = {
             researchedMessage: "It's flaky, that's for sure. It's quite brittle as well, and it tastes funny.",
             effectDesc: "Catching driftwood is now a thing. We're very bad at it.",
             cost: {
-                science: 5,
+                science: 10000,
             },
             required: {
                 upgrades: ["sunObservation"],
             },
-            // events: ["shoreGiveDriftwood"],
+	    // events: ["shoreGiveDriftwood"],
         },
         mudskipperContact: {
             name: "Mudskipper Capture",
@@ -5749,8 +5750,8 @@ SharkGame.Upgrades = {
             researchedMessage: "It was very scared. A lot of gibbering. But its mouth... perfect for catching driftwood...",
             effectDesc: "Word has gone round, and mudskippers can now stay alive for the small fee of catching driftwood for us.",
             cost: {
-                science: 5,
-                driftwood: 10,
+                science: 25000,
+                driftwood: 40,
             },
             required: {
                 upgrades: ["driftwoodAnalysis"],
@@ -5764,8 +5765,8 @@ SharkGame.Upgrades = {
             researchedMessage: "The solution: moisture-retaining armour! Now they can get more driftwood!",
             effectDesc: "With their new moisture-retaining armour, mudskippers are twice as effective at retrieving driftwood.",
             cost: {
-                science: 15,
-                crystal: 15,
+                science: 50000,
+                crystal: 500,
             },
             required: {
                 upgrades: ["mudskipperContact"],
@@ -5783,11 +5784,12 @@ SharkGame.Upgrades = {
             researchedMessage: "So, they stopped raiding us. They also sent five of their own to talk to us. They call themselves 'caracaras', and hooboy, do they seem haughty.",
             effectDesc: "The truce was a success, and caracaras can now offer their services to hunt us fish and get us... safe sand.",
             cost: {
-                fish: 2500,
+                fish: 25000,
             },
             required: {
-                upgrades: [/* "hardbarkCoating", */"statsDiscovery", "agriculture"],
+                upgrades: ["statsDiscovery", "agriculture", "mudskipperBurrowing"],
             },
+	    events: ["shoreRaidersAintRallying"],
         },
         crystalTalons: {
             name: "Crystal Talon-Gear",
@@ -5815,40 +5817,41 @@ SharkGame.Upgrades = {
                 "It seems like this seagrass gets all into the sand and supports its integrity. We're gonna need a lot of this stuff, so we've delegated crabs to plant it and plots of sand to mass-grow it in.",
             effectDesc: "Seagrass farms and stabilizer crabs are now available. Stability!",
             cost: {
-                seagrass: 150,
+                // seagrass: 150,
+		seagrass: 25,
             },
             required: {
                 upgrades: ["sunObservation"],
             },
-            effect: {
-                addSandIncome: {
-                    seagrass: 0.0000001,
-                },
-                addRoughSandIncome: {
-                    seagrass: -0.0000001,
-                },
-            },
+	    effect: {
+	        addSandIncome: {
+		    seagrass: 0.0000001,
+		},
+	        addRoughSandIncome: {
+		    seagrass: -0.0000001,
+		},
+	    },
         },
-        strategicStabilization: {
-            name: "Strategic Stabilization",
-            desc: "Having crabs plant seagrass is nice, but we're struggling to remember where we planted it.",
-            researchedMessage: "We told the crabs to plant their seagrass in one spot, and it started growing a lot better. Turns out that planting it on softer sand is beneficial!",
-            effectDesc: "We can now put a bunch of seagrass and sand together in a pile to make a seagrass farm. More seagrass!",
-            cost: {
-                science: 6000,
+	strategicStabilization: {
+	    name: "Strategic Stabilization",
+	    desc: "Having crabs plant seagrass is nice, but we're struggling to remember where we planted it.",
+	    researchedMessage: "We told the crabs to plant their seagrass in one spot, and it started growing a lot better. Turns out that planting it on softer sand is beneficial!",
+	    effectDesc: "We can now put a bunch of seagrass and sand together in a pile to make a seagrass farm. More seagrass!",
+	    cost: {
+		science: 6000,
                 sand: 2500,
-                seagrass: 1000,
+		seagrass: 1000,
             },
-            effect: {
+	    effect: {
                 incomeMultiplier: {
                     stabilizer: 2,
                 },
             },
-            required: {
+	    required: {
                 upgrades: ["agriculture"],
-                seen: ["stabilizer"],
+		seen: ["stabilizer"]
             },
-        },
+	},
         sunObservation: {
             name: "Sun Observation",
             desc: "We must determine what is with the very bright orb in the sky above the water.",
@@ -5870,7 +5873,7 @@ SharkGame.Upgrades = {
         laserRays: {
             name: "Lasers",
             desc: "Using arcane shark mystery science, capture the heat of the sun for powerful usage.",
-            researchedMessage: "The sun's heat can be used to charge lasers that'll fuse sand into crystal! Future!",
+            researchedMessage: "The sun's heat can be used to charge lasers that fuse sand into crystal! Future!",
             effectDesc: "Lasers can now be used to burn the very sand to glassy crystal.",
             cost: {
                 science: 100,
@@ -5881,9 +5884,9 @@ SharkGame.Upgrades = {
                 upgrades: ["thermalVents"],
             },
         }, // maybe? 22/9/26: no, they make shore quellers redundant
-        // 5/11/2026: they can be prereqs for manual lasers, however
-        memorization: {
-            name: "Memorization",
+	// 5/11/2026: they can be prereqs for manual lasers, however
+	memorization: {
+	    name: "Memorization",
             desc: "The mudskippers yap a lot about their oral tales and don't seem to know how to shut up. But they do have better memories than ours.",
             researchedMessage: "If we drill our research into their brains, mudskippers can repeat the things we forget. Useful.",
             effectDesc: "Mudskippers can learn shark research, and regurgitate it upon command. Scientists are four times faster now.",
@@ -5900,41 +5903,41 @@ SharkGame.Upgrades = {
                 },
             },
         },
-        breedingBurrows: {
-            name: "Birth Burrows", // hospital burrows, maybe?
+	breedingBurrows: {
+	    name: "Birth Burrows", // hospital burrows, maybe?
             desc: "Mudskippers multiply like plants while our nurses and broods suffer. What's the deal?",
             researchedMessage: "Turns out these burrows of theirs shield them from rough sand. We've constructed some for our breeders already, and now they raise five times as many creatures as they used to.",
             effectDesc:
                 "Breeders now live in burrows, where they're shielded from the storm. They work five times as efficiently as a result. Safety!",
             cost: {
                 science: 7500,
-                sand: 25000,
+		sand: 25000,
             },
             required: {
                 upgrades: ["mudskipperBurrowing"],
-                seen: ["nurse", "maker", "brood", "burrow"],
+		seen: ["nurse", "maker", "brood", "burrow"],
             },
             effect: {
                 incomeMultiplier: {
                     nurse: 5,
-                    // maker: 5,
-                    brood: 5,
+		    // maker: 5,
+		    brood: 5,
                 },
             },
         },
-        sandSifting: {
-            name: "Sand Sifting",
+	sandSifting: {
+	    name: "Sand Sifting",
             desc: "Our farms don't produce as much seagrass as we'd like them to. The grass itself seems fine, so it's probably the sand.",
             researchedMessage: "If we separate the normal sand from the rough sand in a big holey bowl, we can grow twice as much seagrass!",
             effectDesc: "Sifting now separates ideal sand from unideal sand. The farms grow twice as much now.",
             cost: {
                 science: 7500,
-                sand: 35000,
-                seagrass: 350,
+		sand: 35000,
+		seagrass: 350,
             },
             required: {
                 upgrades: ["agriculture"],
-                seen: ["seagrassFarm"],
+		seen: ["seagrassFarm"],
             },
             effect: {
                 incomeMultiplier: {
@@ -5972,7 +5975,7 @@ SharkGame.Upgrades = {
             },
             required: {
                 upgrades: ["exploration"],
-                seen: ["safeholdSentinel", "caracara"],
+		seen: ["safeholdSentinel", "caracara"],
             },
             effect: {
                 incomeMultiplier: {
@@ -6008,13 +6011,13 @@ SharkGame.Upgrades = {
             },
             // effect: { }, // I just had a cool idea for a 'truce' resource that boosts income, but nah -- Three Eels
         }, */
-        documentation: {
-            name: "Documentation",
-            desc: "The mudskippers love their oral tales, and now, their research, but they never write any of it down.",
-            researchedMessage: "We introduced the concept of writing to them. They seem a little confused about it, but now they work six times faster.",
+	documentation: {
+	    name: "Documentation",
+            desc: "The mudskippers have a lot of oral tales, and now, research, but they never write any of it down.",
+            researchedMessage: "We introduced the concept of writing to them. They seemed a little confused about it, but now they work six times faster.",
             effectDesc: "Mudskippers have been taught the art of the written language. We should've done this way earlier.",
             cost: {
-                seagrass: 15000,
+		driftwood: 15000,
                 science: 1e7,
             },
             required: {
@@ -6054,14 +6057,14 @@ SharkGame.Upgrades = {
                 },
             },
         },
-        /* betterGeology: {
+	/* betterGeology: {
             name: "Improved Geology",
             desc: "At the shorefront, the rays couldn't make learn as much about sand as they'd have liked to. Since the ground here is safer, we'll give it another shot.",
             researchedMessage: "There's a lot about sand we didn't know! Did you know that sand isn't normally rough?",
             effectDesc: "With their new and improved definition of geology, rays and ray makers work twice as efficiently.",
             cost: {
                 science: 2e7,
-                sand: 5e6,
+		sand: 5e6,
             },
             required: {
                 upgrades: ["farExploration"],
@@ -6069,7 +6072,7 @@ SharkGame.Upgrades = {
             effect: {
                 incomeMultiplier: {
                     ray: 2,
-                    maker: 2,
+		    maker: 2,
                 },
             },
         }, */
@@ -6084,7 +6087,7 @@ SharkGame.Upgrades = {
             },
             required: {
                 upgrade: ["farExploration"],
-                seen: ["caracara"],
+		seen: ["caracara"],
             },
             effect: {
                 incomeMultiplier: {
@@ -6123,7 +6126,7 @@ SharkGame.Upgrades = {
             },
             // effect: {},
         },
-        skySwimming: {
+	skySwimming: {
             name: "Sky Swimming",
             desc: "The caracaras move through the sky similarly to how we move through water. They're graceful enough, but they could use some tricks.",
             researchedMessage: "We had to adapt the tricks (sky is apparently very insubstantial), but it worked. Caracaras are four times as efficient now!",
@@ -6133,13 +6136,13 @@ SharkGame.Upgrades = {
             },
             required: {
                 upgrades: ["beyondwalkerPairing"],
-                seen: ["caracara"],
+		seen: ["caracara"],
             },
             effect: {
                 incomeMultiplier: {
                     caracara: 4,
-                    retrievalDuo: 4,
-                    connoisseur: 4,
+		    retrievalDuo: 4,
+		    connoisseur: 4,
                 },
             },
         },
@@ -6154,7 +6157,7 @@ SharkGame.Upgrades = {
             },
             required: {
                 upgrades: ["beyondwalkerPairing"],
-                seen: ["retrievalDuo"],
+		seen: ["retrievalDuo"],
             },
             // effect: {},
         },
@@ -6182,7 +6185,7 @@ SharkGame.Upgrades = {
             },
             required: {
                 upgrades: ["taleHeeding"],
-                seen: ["barrageBraver"],
+		seen: ["barrageBraver"],
             },
             effect: {
                 addIntelIncome: {
@@ -6211,7 +6214,7 @@ SharkGame.Upgrades = {
             },
             required: {
                 upgrades: ["taleHeeding"],
-                seen: ["barrageBraver"],
+		seen: ["barrageBraver"],
             },
             // effect: {},
             // events: [],
@@ -6294,7 +6297,7 @@ SharkGame.Upgrades = {
                     hardbarkSmith: 7,
                     seagrassFarm: 7,
                     exchangeStation: 7,
-                },
+		},
             },
         },
         fullGatemaster: {

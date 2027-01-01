@@ -1,8 +1,5 @@
-// this puns.js is a wip. it runs on the facts.js code so there's most likely going to be bugs. --ThreeEels
-// suggested by base4 (spencers145) in 2021, initiated by ThreeEels in Jan 2026.
-
 SharkGame.Puns = {
-    dilutedResources: ["shark", "ray", "crab", "fish"], // dilute these while not in starter to keep the bad puns fresher
+    dilutedResources: ["shark", "ray", "crab", "fish"], // analogous to facts, show these less often outside of start
 
     showPun() {
         log.addMessage(this.getPun());
@@ -50,11 +47,6 @@ SharkGame.Puns = {
         });
 
         if (anyAvailableResource) {
-            // only 10% chance to include the 'default' puns
-            // this is because those puns are seen all over the place
-            // they would end up diluting the world-specific and resource-specific puns
-            //
-            // also acts as a failsafe in case there are no other puns to display
             if (Math.random() < 0.1 || pool.length === 0) {
                 _.each(this.default, (pun) => {
                     pool.push(sharktext.boldString("Pun: ") + `<i>${pun}</i>`);
@@ -62,7 +54,7 @@ SharkGame.Puns = {
             }
             return pool;
         } else {
-            return ["Pun: <i>New puns are unlocked with new resources. Keep playing to unlock some!</i>"];
+            return [sharktext.boldString("Pun: ") + "<i>New puns are unlocked with new resources. Keep playing to unlock some!</i>"];
         }
     },
 
@@ -78,10 +70,11 @@ SharkGame.Puns = {
             "Clownfish aren't popular. They taste funny.",
             "Efficiency? Yeah, that's where the fish usually is.",
             "Why was the jackfish fined so harshly? Weeks of unpaid pike-ing tickets.",
+            "Don’t make a fountain out of a sole hill. It never ends well.",
         ],
         // The hogfish rooted around the sand, uncovering its target. “You’re under awrasst!” he shouted.
         // “Please! I’m a single fish with a fish family to feed!” exclaimed the snail thief, “A fish child! A catfish, a dogf-“
-        // “Stop refishting!!” responded the offisher, as he unloaded 28 rounds into the slippery d**k point blank with extreme prejudice.
+        // “Stop refishting!!” responded the offisher, as he unloaded 28 rounds into the slippery fella point blank with extreme prejudice.
         // -- courtesy of Morally Unethical
         sand: [
             "No matter who's dead, the seafloor always sands its regards.",
@@ -112,16 +105,19 @@ SharkGame.Puns = {
         billfish: [
             "To a shark, a nose-spear would be quite unwieldy. The billfish say it's great. They have a point.",
         ],
-        caracara: [
-            "A caracara got scammed of all her fish. She never knew she could be so gull-ible.", // this actually doesn't work as caracaras are falcons, not gulls -- Three Eels
+        turtle: [
+            "The leatherback still remembers her days in a band. She played the tortuba.",
         ],
+        /* caracara: [
+            "A caracara got scammed of all her fish. She never knew she could be so gull-ible.", // this actually doesn't work as caracaras are falcons, not gulls -- Three Eels
+        ], */
         // one to add if we ever get sea snakes:
         // "The sea snake pirate was never a fan of the rickety cannons. He was always wary lest they blow the ship to slithereens."
 
     },
 
     default: [
-        "This puns system was based off of the facts system.<br>That's it. There's no punchline to this.",
+        "This puns system was based off of the fun facts system.<br>That's it. There's no punchline to this.",
         "A lot of these puns are community-contributed from the Discord server. Pretty much anyone can submit a pun if they're there!",
     ],
 };

@@ -109,7 +109,7 @@ SharkGame.FunFacts = {
     },
 
     resourceBased: {
-        fish: ["To put on a burst of speed, fish curl their bodies into a C-shape and thrash their tails one or two times to thrust themselves forward."],
+        fish: ["To put on a burst of speed, fish curl their bodies into a C-shape and thrash their tails once or twice to thrust themselves forward."],
         // i added a fish fact! -- Three Eels
         shark: [
             "There are many species of sharks that investigate things with their mouths. This can end badly for the subject of investigation.",
@@ -351,6 +351,7 @@ SharkGame.FunFacts = {
             "Turtles are evolutionarily very old. Their history spans back to the age of the dinosaurs.",
             "A turtle's shell is actually part of its skeleton, made up of around 50 bones.",
         ],
+
     },
 
     default: [

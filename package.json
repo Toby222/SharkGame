@@ -22,11 +22,11 @@
     "devDependencies": {
         "@eslint/js": "^9.0.0",
         "@types/jquery": "^4.0.1",
-        "@types/lodash": "^4.17.25",
+        "@types/lodash": "^4.17.28",
         "@types/pako": "^1.0.1",
-        "eslint": "^9.0.0",
-        "neostandard": "^0.13.0",
-        "sass": "^1.104.1",
+        "eslint": "^10.16.0",
+        "neostandard": "^0.14.2",
+        "sass": "^1.109.0",
         "simple-git-hooks": "^2.14.0"
     },
     "simple-git-hooks": {

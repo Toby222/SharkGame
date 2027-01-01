@@ -95,7 +95,7 @@ SharkGame.Sprites = {
             h: 50,
         },
     },
-    "actions/forgeSpronge": {
+    "actions/echoShiftCrab": {
         frame: {
             x: 300,
             y: 150,
@@ -103,7 +103,7 @@ SharkGame.Sprites = {
             h: 50,
         },
     },
-    "actions/fuseAncientPart": {
+    "actions/echoShiftRay": {
         frame: {
             x: 300,
             y: 200,
@@ -111,7 +111,7 @@ SharkGame.Sprites = {
             h: 50,
         },
     },
-    "actions/fuseCalcinium": {
+    "actions/echoShiftShark": {
         frame: {
             x: 300,
             y: 250,
@@ -119,9 +119,33 @@ SharkGame.Sprites = {
             h: 50,
         },
     },
-    "actions/fuseDelphinium": {
+    "actions/forgeSpronge": {
         frame: {
             x: 0,
+            y: 300,
+            w: 50,
+            h: 50,
+        },
+    },
+    "actions/fuseAncientPart": {
+        frame: {
+            x: 50,
+            y: 300,
+            w: 50,
+            h: 50,
+        },
+    },
+    "actions/fuseCalcinium": {
+        frame: {
+            x: 100,
+            y: 300,
+            w: 50,
+            h: 50,
+        },
+    },
+    "actions/fuseDelphinium": {
+        frame: {
+            x: 150,
             y: 300,
             w: 50,
             h: 50,
@@ -129,7 +153,7 @@ SharkGame.Sprites = {
     },
     "actions/getAcolyte": {
         frame: {
-            x: 50,
+            x: 200,
             y: 300,
             w: 50,
             h: 50,
@@ -137,7 +161,7 @@ SharkGame.Sprites = {
     },
     "actions/getAutoTransmuter": {
         frame: {
-            x: 100,
+            x: 250,
             y: 300,
             w: 50,
             h: 50,
@@ -145,7 +169,7 @@ SharkGame.Sprites = {
     },
     "actions/getBerrier": {
         frame: {
-            x: 150,
+            x: 300,
             y: 300,
             w: 50,
             h: 50,
@@ -153,24 +177,24 @@ SharkGame.Sprites = {
     },
     "actions/getBillfish": {
         frame: {
-            x: 200,
-            y: 300,
+            x: 350,
+            y: 0,
             w: 50,
             h: 50,
         },
     },
     "actions/getBillfishExplorer": {
         frame: {
-            x: 250,
-            y: 300,
+            x: 350,
+            y: 50,
             w: 50,
             h: 50,
         },
     },
     "actions/getBillfishMechanic": {
         frame: {
-            x: 300,
-            y: 300,
+            x: 350,
+            y: 100,
             w: 50,
             h: 50,
         },
@@ -178,7 +202,7 @@ SharkGame.Sprites = {
     "actions/getBillfishPair": {
         frame: {
             x: 350,
-            y: 0,
+            y: 150,
             w: 50,
             h: 50,
         },
@@ -186,7 +210,7 @@ SharkGame.Sprites = {
     "actions/getBiologist": {
         frame: {
             x: 350,
-            y: 50,
+            y: 200,
             w: 50,
             h: 50,
         },
@@ -194,7 +218,7 @@ SharkGame.Sprites = {
     "actions/getBrood": {
         frame: {
             x: 350,
-            y: 100,
+            y: 250,
             w: 50,
             h: 50,
         },
@@ -202,38 +226,38 @@ SharkGame.Sprites = {
     "actions/getCalciniumConverter": {
         frame: {
             x: 350,
-            y: 150,
+            y: 300,
             w: 50,
             h: 50,
         },
     },
     "actions/getChimaera": {
         frame: {
-            x: 350,
-            y: 200,
+            x: 0,
+            y: 350,
             w: 50,
             h: 50,
         },
     },
     "actions/getChorus": {
         frame: {
-            x: 350,
-            y: 250,
+            x: 50,
+            y: 350,
             w: 50,
             h: 50,
         },
     },
     "actions/getClam": {
         frame: {
-            x: 350,
-            y: 300,
+            x: 100,
+            y: 350,
             w: 50,
             h: 50,
         },
     },
     "actions/getClamCollector": {
         frame: {
-            x: 0,
+            x: 150,
             y: 350,
             w: 50,
             h: 50,
@@ -241,7 +265,7 @@ SharkGame.Sprites = {
     },
     "actions/getClamScavenger": {
         frame: {
-            x: 50,
+            x: 200,
             y: 350,
             w: 50,
             h: 50,
@@ -249,7 +273,7 @@ SharkGame.Sprites = {
     },
     "actions/getCollective": {
         frame: {
-            x: 100,
+            x: 250,
             y: 350,
             w: 50,
             h: 50,
@@ -257,7 +281,7 @@ SharkGame.Sprites = {
     },
     "actions/getCollector": {
         frame: {
-            x: 150,
+            x: 300,
             y: 350,
             w: 50,
             h: 50,
@@ -265,7 +289,7 @@ SharkGame.Sprites = {
     },
     "actions/getCoralFarm": {
         frame: {
-            x: 200,
+            x: 350,
             y: 350,
             w: 50,
             h: 50,
@@ -273,24 +297,24 @@ SharkGame.Sprites = {
     },
     "actions/getCrab": {
         frame: {
-            x: 250,
-            y: 350,
+            x: 400,
+            y: 0,
             w: 50,
             h: 50,
         },
     },
     "actions/getCrimsonCombine": {
         frame: {
-            x: 300,
-            y: 350,
+            x: 400,
+            y: 50,
             w: 50,
             h: 50,
         },
     },
     "actions/getCrystalMiner": {
         frame: {
-            x: 350,
-            y: 350,
+            x: 400,
+            y: 100,
             w: 50,
             h: 50,
         },
@@ -298,7 +322,7 @@ SharkGame.Sprites = {
     "actions/getCuriousCrab": {
         frame: {
             x: 400,
-            y: 0,
+            y: 150,
             w: 50,
             h: 50,
         },
@@ -306,7 +330,7 @@ SharkGame.Sprites = {
     "actions/getDiver": {
         frame: {
             x: 400,
-            y: 50,
+            y: 200,
             w: 50,
             h: 50,
         },
@@ -314,7 +338,7 @@ SharkGame.Sprites = {
     "actions/getDolphin": {
         frame: {
             x: 400,
-            y: 100,
+            y: 250,
             w: 50,
             h: 50,
         },
@@ -322,7 +346,7 @@ SharkGame.Sprites = {
     "actions/getEcho": {
         frame: {
             x: 400,
-            y: 150,
+            y: 300,
             w: 50,
             h: 50,
         },
@@ -330,38 +354,38 @@ SharkGame.Sprites = {
     "actions/getEel": {
         frame: {
             x: 400,
-            y: 200,
+            y: 350,
             w: 50,
             h: 50,
         },
     },
     "actions/getEggBrooder": {
         frame: {
-            x: 400,
-            y: 250,
+            x: 0,
+            y: 400,
             w: 50,
             h: 50,
         },
     },
     "actions/getExplorer": {
         frame: {
-            x: 400,
-            y: 300,
+            x: 50,
+            y: 400,
             w: 50,
             h: 50,
         },
     },
     "actions/getExtractionTeam": {
         frame: {
-            x: 400,
-            y: 350,
+            x: 100,
+            y: 400,
             w: 50,
             h: 50,
         },
     },
     "actions/getFarmer": {
         frame: {
-            x: 0,
+            x: 150,
             y: 400,
             w: 50,
             h: 50,
@@ -369,7 +393,7 @@ SharkGame.Sprites = {
     },
     "actions/getFishMachine": {
         frame: {
-            x: 50,
+            x: 200,
             y: 400,
             w: 50,
             h: 50,
@@ -377,7 +401,7 @@ SharkGame.Sprites = {
     },
     "actions/getHarvester": {
         frame: {
-            x: 100,
+            x: 250,
             y: 400,
             w: 50,
             h: 50,
@@ -385,7 +409,7 @@ SharkGame.Sprites = {
     },
     "actions/getHeater": {
         frame: {
-            x: 150,
+            x: 300,
             y: 400,
             w: 50,
             h: 50,
@@ -393,7 +417,7 @@ SharkGame.Sprites = {
     },
     "actions/getHistorian": {
         frame: {
-            x: 200,
+            x: 350,
             y: 400,
             w: 50,
             h: 50,
@@ -401,7 +425,7 @@ SharkGame.Sprites = {
     },
     "actions/getInvestigator": {
         frame: {
-            x: 250,
+            x: 400,
             y: 400,
             w: 50,
             h: 50,
@@ -409,24 +433,24 @@ SharkGame.Sprites = {
     },
     "actions/getJellyfish": {
         frame: {
-            x: 300,
-            y: 400,
+            x: 450,
+            y: 0,
             w: 50,
             h: 50,
         },
     },
     "actions/getKelpCultivator": {
         frame: {
-            x: 350,
-            y: 400,
+            x: 450,
+            y: 50,
             w: 50,
             h: 50,
         },
     },
     "actions/getLaser": {
         frame: {
-            x: 400,
-            y: 400,
+            x: 450,
+            y: 100,
             w: 50,
             h: 50,
         },
@@ -434,7 +458,7 @@ SharkGame.Sprites = {
     "actions/getLobster": {
         frame: {
             x: 450,
-            y: 0,
+            y: 150,
             w: 50,
             h: 50,
         },
@@ -442,7 +466,7 @@ SharkGame.Sprites = {
     "actions/getLobter": {
         frame: {
             x: 450,
-            y: 50,
+            y: 200,
             w: 50,
             h: 50,
         },
@@ -450,7 +474,7 @@ SharkGame.Sprites = {
     "actions/getMaker": {
         frame: {
             x: 450,
-            y: 100,
+            y: 250,
             w: 50,
             h: 50,
         },
@@ -458,7 +482,7 @@ SharkGame.Sprites = {
     "actions/getManta": {
         frame: {
             x: 450,
-            y: 150,
+            y: 300,
             w: 50,
             h: 50,
         },
@@ -466,7 +490,7 @@ SharkGame.Sprites = {
     "actions/getNurse": {
         frame: {
             x: 450,
-            y: 200,
+            y: 350,
             w: 50,
             h: 50,
         },
@@ -474,38 +498,38 @@ SharkGame.Sprites = {
     "actions/getOctopus": {
         frame: {
             x: 450,
-            y: 250,
+            y: 400,
             w: 50,
             h: 50,
         },
     },
     "actions/getPhilosopher": {
         frame: {
-            x: 450,
-            y: 300,
+            x: 0,
+            y: 450,
             w: 50,
             h: 50,
         },
     },
     "actions/getPit": {
         frame: {
-            x: 450,
-            y: 350,
+            x: 50,
+            y: 450,
             w: 50,
             h: 50,
         },
     },
     "actions/getPlanter": {
         frame: {
-            x: 450,
-            y: 400,
+            x: 100,
+            y: 450,
             w: 50,
             h: 50,
         },
     },
     "actions/getQueen": {
         frame: {
-            x: 0,
+            x: 150,
             y: 450,
             w: 50,
             h: 50,
@@ -513,7 +537,7 @@ SharkGame.Sprites = {
     },
     "actions/getResearcher": {
         frame: {
-            x: 50,
+            x: 200,
             y: 450,
             w: 50,
             h: 50,
@@ -521,7 +545,7 @@ SharkGame.Sprites = {
     },
     "actions/getSandDigger": {
         frame: {
-            x: 100,
+            x: 250,
             y: 450,
             w: 50,
             h: 50,
@@ -529,7 +553,7 @@ SharkGame.Sprites = {
     },
     "actions/getScavenger": {
         frame: {
-            x: 150,
+            x: 300,
             y: 450,
             w: 50,
             h: 50,
@@ -537,7 +561,7 @@ SharkGame.Sprites = {
     },
     "actions/getScholar": {
         frame: {
-            x: 200,
+            x: 350,
             y: 450,
             w: 50,
             h: 50,
@@ -545,7 +569,7 @@ SharkGame.Sprites = {
     },
     "actions/getScientist": {
         frame: {
-            x: 250,
+            x: 400,
             y: 450,
             w: 50,
             h: 50,
@@ -553,7 +577,7 @@ SharkGame.Sprites = {
     },
     "actions/getSeaApple": {
         frame: {
-            x: 300,
+            x: 450,
             y: 450,
             w: 50,
             h: 50,
@@ -561,24 +585,24 @@ SharkGame.Sprites = {
     },
     "actions/getShark": {
         frame: {
-            x: 350,
-            y: 450,
+            x: 500,
+            y: 0,
             w: 50,
             h: 50,
         },
     },
     "actions/getShoveler": {
         frame: {
-            x: 400,
-            y: 450,
+            x: 500,
+            y: 50,
             w: 50,
             h: 50,
         },
     },
     "actions/getShrimp": {
         frame: {
-            x: 450,
-            y: 450,
+            x: 500,
+            y: 100,
             w: 50,
             h: 50,
         },
@@ -586,7 +610,7 @@ SharkGame.Sprites = {
     "actions/getSifter": {
         frame: {
             x: 500,
-            y: 0,
+            y: 150,
             w: 50,
             h: 50,
         },
@@ -594,7 +618,7 @@ SharkGame.Sprites = {
     "actions/getSkimmer": {
         frame: {
             x: 500,
-            y: 50,
+            y: 200,
             w: 50,
             h: 50,
         },
@@ -602,7 +626,7 @@ SharkGame.Sprites = {
     "actions/getSnail": {
         frame: {
             x: 500,
-            y: 100,
+            y: 250,
             w: 50,
             h: 50,
         },
@@ -610,7 +634,7 @@ SharkGame.Sprites = {
     "actions/getSnailBotanist": {
         frame: {
             x: 500,
-            y: 150,
+            y: 300,
             w: 50,
             h: 50,
         },
@@ -618,7 +642,7 @@ SharkGame.Sprites = {
     "actions/getSnailGeologist": {
         frame: {
             x: 500,
-            y: 200,
+            y: 350,
             w: 50,
             h: 50,
         },
@@ -626,7 +650,7 @@ SharkGame.Sprites = {
     "actions/getSnailMalacologist": {
         frame: {
             x: 500,
-            y: 250,
+            y: 400,
             w: 50,
             h: 50,
         },
@@ -634,36 +658,12 @@ SharkGame.Sprites = {
     "actions/getSnailMalacologist2": {
         frame: {
             x: 500,
-            y: 300,
-            w: 50,
-            h: 50,
-        },
-    },
-    "actions/getSpawner": {
-        frame: {
-            x: 500,
-            y: 350,
-            w: 50,
-            h: 50,
-        },
-    },
-    "actions/getSpawnerHatted": {
-        frame: {
-            x: 500,
-            y: 400,
-            w: 50,
-            h: 50,
-        },
-    },
-    "actions/getSpongeFarm": {
-        frame: {
-            x: 500,
             y: 450,
             w: 50,
             h: 50,
         },
     },
-    "actions/getSprongeSmelter": {
+    "actions/getSpawner": {
         frame: {
             x: 0,
             y: 500,
@@ -671,7 +671,7 @@ SharkGame.Sprites = {
             h: 50,
         },
     },
-    "actions/getSquid": {
+    "actions/getSpawnerHatted": {
         frame: {
             x: 50,
             y: 500,
@@ -679,7 +679,7 @@ SharkGame.Sprites = {
             h: 50,
         },
     },
-    "actions/getStormgoer": {
+    "actions/getSpongeFarm": {
         frame: {
             x: 100,
             y: 500,
@@ -687,7 +687,7 @@ SharkGame.Sprites = {
             h: 50,
         },
     },
-    "actions/getTechnician": {
+    "actions/getSprongeSmelter": {
         frame: {
             x: 150,
             y: 500,
@@ -695,7 +695,7 @@ SharkGame.Sprites = {
             h: 50,
         },
     },
-    "actions/getTirelessCrafter": {
+    "actions/getSquid": {
         frame: {
             x: 200,
             y: 500,
@@ -703,7 +703,7 @@ SharkGame.Sprites = {
             h: 50,
         },
     },
-    "actions/getTreasurer": {
+    "actions/getStormgoer": {
         frame: {
             x: 250,
             y: 500,
@@ -711,7 +711,7 @@ SharkGame.Sprites = {
             h: 50,
         },
     },
-    "actions/getTurtle": {
+    "actions/getTechnician": {
         frame: {
             x: 300,
             y: 500,
@@ -719,7 +719,7 @@ SharkGame.Sprites = {
             h: 50,
         },
     },
-    "actions/getTurtleHarmonizer": {
+    "actions/getTirelessCrafter": {
         frame: {
             x: 350,
             y: 500,
@@ -727,7 +727,7 @@ SharkGame.Sprites = {
             h: 50,
         },
     },
-    "actions/getTurtleLocator": {
+    "actions/getTreasurer": {
         frame: {
             x: 400,
             y: 500,
@@ -735,7 +735,7 @@ SharkGame.Sprites = {
             h: 50,
         },
     },
-    "actions/getTurtleTransporter": {
+    "actions/getTurtle": {
         frame: {
             x: 450,
             y: 500,
@@ -743,7 +743,7 @@ SharkGame.Sprites = {
             h: 50,
         },
     },
-    "actions/getUrchin": {
+    "actions/getTurtleHarmonizer": {
         frame: {
             x: 500,
             y: 500,
@@ -751,7 +751,7 @@ SharkGame.Sprites = {
             h: 50,
         },
     },
-    "actions/getWhale": {
+    "actions/getTurtleLocator": {
         frame: {
             x: 550,
             y: 0,
@@ -759,7 +759,7 @@ SharkGame.Sprites = {
             h: 50,
         },
     },
-    "actions/getWorker": {
+    "actions/getTurtleTransporter": {
         frame: {
             x: 550,
             y: 50,
@@ -767,7 +767,7 @@ SharkGame.Sprites = {
             h: 50,
         },
     },
-    "actions/jellyfishToScience": {
+    "actions/getUrchin": {
         frame: {
             x: 550,
             y: 100,
@@ -775,7 +775,7 @@ SharkGame.Sprites = {
             h: 50,
         },
     },
-    "actions/makeSacrifice": {
+    "actions/getWhale": {
         frame: {
             x: 550,
             y: 150,
@@ -783,7 +783,7 @@ SharkGame.Sprites = {
             h: 50,
         },
     },
-    "actions/molluskIdentification": {
+    "actions/getWorker": {
         frame: {
             x: 550,
             y: 200,
@@ -791,7 +791,7 @@ SharkGame.Sprites = {
             h: 50,
         },
     },
-    "actions/pearlConversion": {
+    "actions/jellyfishToScience": {
         frame: {
             x: 550,
             y: 250,
@@ -799,7 +799,7 @@ SharkGame.Sprites = {
             h: 50,
         },
     },
-    "actions/prySponge": {
+    "actions/makeSacrifice": {
         frame: {
             x: 550,
             y: 300,
@@ -807,7 +807,7 @@ SharkGame.Sprites = {
             h: 50,
         },
     },
-    "actions/seaApplesToScience": {
+    "actions/molluskIdentification": {
         frame: {
             x: 550,
             y: 350,
@@ -815,7 +815,7 @@ SharkGame.Sprites = {
             h: 50,
         },
     },
-    "actions/seagrassToScience": {
+    "actions/pearlConversion": {
         frame: {
             x: 550,
             y: 400,
@@ -823,7 +823,7 @@ SharkGame.Sprites = {
             h: 50,
         },
     },
-    "actions/echoShiftCrab": {
+    "actions/prySponge": {
         frame: {
             x: 550,
             y: 450,
@@ -831,7 +831,7 @@ SharkGame.Sprites = {
             h: 50,
         },
     },
-    "actions/echoShiftRay": {
+    "actions/seaApplesToScience": {
         frame: {
             x: 550,
             y: 500,
@@ -839,7 +839,7 @@ SharkGame.Sprites = {
             h: 50,
         },
     },
-    "actions/echoShiftShark": {
+    "actions/seagrassToScience": {
         frame: {
             x: 0,
             y: 550,
@@ -967,10 +967,18 @@ SharkGame.Sprites = {
             h: 50,
         },
     },
-    "technologies/apologeticAmnesty": {
+    "technologies/antipestPatrols": {
         frame: {
             x: 600,
             y: 200,
+            w: 50,
+            h: 50,
+        },
+    },
+    "technologies/apologeticAmnesty": {
+        frame: {
+            x: 600,
+            y: 250,
             w: 50,
             h: 50,
         },
@@ -978,7 +986,7 @@ SharkGame.Sprites = {
     "technologies/aquamarineFusion": {
         frame: {
             x: 600,
-            y: 250,
+            y: 300,
             w: 50,
             h: 50,
         },
@@ -986,7 +994,7 @@ SharkGame.Sprites = {
     "technologies/arcaneCompass": {
         frame: {
             x: 600,
-            y: 300,
+            y: 350,
             w: 50,
             h: 50,
         },
@@ -994,7 +1002,7 @@ SharkGame.Sprites = {
     "technologies/arcaneSacrifice": {
         frame: {
             x: 600,
-            y: 350,
+            y: 400,
             w: 50,
             h: 50,
         },
@@ -1002,7 +1010,7 @@ SharkGame.Sprites = {
     "technologies/arcaneSifting": {
         frame: {
             x: 600,
-            y: 400,
+            y: 450,
             w: 50,
             h: 50,
         },
@@ -1010,7 +1018,7 @@ SharkGame.Sprites = {
     "technologies/assistedExtraction": {
         frame: {
             x: 600,
-            y: 450,
+            y: 500,
             w: 50,
             h: 50,
         },
@@ -1018,22 +1026,22 @@ SharkGame.Sprites = {
     "technologies/automation": {
         frame: {
             x: 600,
-            y: 500,
+            y: 550,
             w: 50,
             h: 50,
         },
     },
     "technologies/billfishBiology": {
         frame: {
-            x: 600,
-            y: 550,
+            x: 0,
+            y: 600,
             w: 50,
             h: 50,
         },
     },
     "technologies/bioelectricity": {
         frame: {
-            x: 0,
+            x: 50,
             y: 600,
             w: 50,
             h: 50,
@@ -1041,7 +1049,7 @@ SharkGame.Sprites = {
     },
     "technologies/bioengineering": {
         frame: {
-            x: 50,
+            x: 100,
             y: 600,
             w: 50,
             h: 50,
@@ -1049,7 +1057,7 @@ SharkGame.Sprites = {
     },
     "technologies/biology": {
         frame: {
-            x: 100,
+            x: 150,
             y: 600,
             w: 50,
             h: 50,
@@ -1057,7 +1065,7 @@ SharkGame.Sprites = {
     },
     "technologies/broodingBiology": {
         frame: {
-            x: 150,
+            x: 200,
             y: 600,
             w: 50,
             h: 50,
@@ -1065,7 +1073,7 @@ SharkGame.Sprites = {
     },
     "technologies/calciniumCybernetics": {
         frame: {
-            x: 200,
+            x: 250,
             y: 600,
             w: 50,
             h: 50,
@@ -1073,7 +1081,7 @@ SharkGame.Sprites = {
     },
     "technologies/calciniumRobotics": {
         frame: {
-            x: 250,
+            x: 300,
             y: 600,
             w: 50,
             h: 50,
@@ -1081,7 +1089,7 @@ SharkGame.Sprites = {
     },
     "technologies/calciniumStudies": {
         frame: {
-            x: 300,
+            x: 350,
             y: 600,
             w: 50,
             h: 50,
@@ -1089,7 +1097,7 @@ SharkGame.Sprites = {
     },
     "technologies/cavernousContact": {
         frame: {
-            x: 350,
+            x: 400,
             y: 600,
             w: 50,
             h: 50,
@@ -1097,7 +1105,7 @@ SharkGame.Sprites = {
     },
     "technologies/cetaceanAwareness": {
         frame: {
-            x: 400,
+            x: 450,
             y: 600,
             w: 50,
             h: 50,
@@ -1105,7 +1113,7 @@ SharkGame.Sprites = {
     },
     "technologies/chimaeraMysticism": {
         frame: {
-            x: 450,
+            x: 500,
             y: 600,
             w: 50,
             h: 50,
@@ -1113,7 +1121,7 @@ SharkGame.Sprites = {
     },
     "technologies/chimaeraReunification": {
         frame: {
-            x: 500,
+            x: 550,
             y: 600,
             w: 50,
             h: 50,
@@ -1121,7 +1129,7 @@ SharkGame.Sprites = {
     },
     "technologies/civilContact": {
         frame: {
-            x: 550,
+            x: 600,
             y: 600,
             w: 50,
             h: 50,
@@ -1129,8 +1137,8 @@ SharkGame.Sprites = {
     },
     "technologies/clamScooping": {
         frame: {
-            x: 600,
-            y: 600,
+            x: 650,
+            y: 0,
             w: 50,
             h: 50,
         },
@@ -1138,7 +1146,7 @@ SharkGame.Sprites = {
     "technologies/consistentCommunication": {
         frame: {
             x: 650,
-            y: 0,
+            y: 50,
             w: 50,
             h: 50,
         },
@@ -1146,7 +1154,7 @@ SharkGame.Sprites = {
     "technologies/coralCollection": {
         frame: {
             x: 650,
-            y: 50,
+            y: 100,
             w: 50,
             h: 50,
         },
@@ -1154,7 +1162,15 @@ SharkGame.Sprites = {
     "technologies/crabBiology": {
         frame: {
             x: 650,
-            y: 100,
+            y: 150,
+            w: 50,
+            h: 50,
+        },
+    },
+    "technologies/crabReform": {
+        frame: {
+            x: 650,
+            y: 200,
             w: 50,
             h: 50,
         },
@@ -1162,7 +1178,7 @@ SharkGame.Sprites = {
     "technologies/creviceContemplation": {
         frame: {
             x: 650,
-            y: 150,
+            y: 250,
             w: 50,
             h: 50,
         },
@@ -1170,7 +1186,7 @@ SharkGame.Sprites = {
     "technologies/crustaceanBiology": {
         frame: {
             x: 650,
-            y: 200,
+            y: 300,
             w: 50,
             h: 50,
         },
@@ -1178,7 +1194,15 @@ SharkGame.Sprites = {
     "technologies/crystalBite": {
         frame: {
             x: 650,
-            y: 250,
+            y: 350,
+            w: 50,
+            h: 50,
+        },
+    },
+    "technologies/crystalClippers": {
+        frame: {
+            x: 650,
+            y: 400,
             w: 50,
             h: 50,
         },
@@ -1186,7 +1210,7 @@ SharkGame.Sprites = {
     "technologies/crystalContainer": {
         frame: {
             x: 650,
-            y: 300,
+            y: 450,
             w: 50,
             h: 50,
         },
@@ -1194,7 +1218,7 @@ SharkGame.Sprites = {
     "technologies/crystalScoop": {
         frame: {
             x: 650,
-            y: 350,
+            y: 500,
             w: 50,
             h: 50,
         },
@@ -1202,7 +1226,7 @@ SharkGame.Sprites = {
     "technologies/crystalSpade": {
         frame: {
             x: 650,
-            y: 400,
+            y: 550,
             w: 50,
             h: 50,
         },
@@ -1210,38 +1234,38 @@ SharkGame.Sprites = {
     "technologies/crystalSpear": {
         frame: {
             x: 650,
-            y: 450,
+            y: 600,
             w: 50,
             h: 50,
         },
     },
     "technologies/crystallineConstruction": {
         frame: {
-            x: 650,
-            y: 500,
+            x: 0,
+            y: 650,
             w: 50,
             h: 50,
         },
     },
     "technologies/curiousCollection": {
         frame: {
-            x: 650,
-            y: 550,
+            x: 50,
+            y: 650,
             w: 50,
             h: 50,
         },
     },
     "technologies/delphineHistory": {
         frame: {
-            x: 650,
-            y: 600,
+            x: 100,
+            y: 650,
             w: 50,
             h: 50,
         },
     },
     "technologies/dolphinBiology": {
         frame: {
-            x: 0,
+            x: 150,
             y: 650,
             w: 50,
             h: 50,
@@ -1249,7 +1273,7 @@ SharkGame.Sprites = {
     },
     "technologies/dolphinTechnology": {
         frame: {
-            x: 50,
+            x: 200,
             y: 650,
             w: 50,
             h: 50,
@@ -1257,7 +1281,7 @@ SharkGame.Sprites = {
     },
     "technologies/eelHabitats": {
         frame: {
-            x: 100,
+            x: 250,
             y: 650,
             w: 50,
             h: 50,
@@ -1265,7 +1289,7 @@ SharkGame.Sprites = {
     },
     "technologies/eightfoldOptimisation": {
         frame: {
-            x: 150,
+            x: 300,
             y: 650,
             w: 50,
             h: 50,
@@ -1273,7 +1297,7 @@ SharkGame.Sprites = {
     },
     "technologies/engineering": {
         frame: {
-            x: 200,
+            x: 350,
             y: 650,
             w: 50,
             h: 50,
@@ -1281,7 +1305,7 @@ SharkGame.Sprites = {
     },
     "technologies/environmentalism": {
         frame: {
-            x: 250,
+            x: 400,
             y: 650,
             w: 50,
             h: 50,
@@ -1289,7 +1313,7 @@ SharkGame.Sprites = {
     },
     "technologies/eternalSong": {
         frame: {
-            x: 300,
+            x: 450,
             y: 650,
             w: 50,
             h: 50,
@@ -1297,7 +1321,7 @@ SharkGame.Sprites = {
     },
     "technologies/eusociality": {
         frame: {
-            x: 350,
+            x: 500,
             y: 650,
             w: 50,
             h: 50,
@@ -1305,7 +1329,7 @@ SharkGame.Sprites = {
     },
     "technologies/exploration": {
         frame: {
-            x: 400,
+            x: 550,
             y: 650,
             w: 50,
             h: 50,
@@ -1313,7 +1337,7 @@ SharkGame.Sprites = {
     },
     "technologies/farExploration": {
         frame: {
-            x: 450,
+            x: 600,
             y: 650,
             w: 50,
             h: 50,
@@ -1321,7 +1345,7 @@ SharkGame.Sprites = {
     },
     "technologies/feedingTechniques": {
         frame: {
-            x: 500,
+            x: 650,
             y: 650,
             w: 50,
             h: 50,
@@ -1329,24 +1353,32 @@ SharkGame.Sprites = {
     },
     "technologies/finalDraft": {
         frame: {
-            x: 550,
-            y: 650,
+            x: 700,
+            y: 0,
             w: 50,
             h: 50,
         },
     },
     "technologies/gateDiscovery": {
         frame: {
-            x: 600,
-            y: 650,
+            x: 700,
+            y: 50,
+            w: 50,
+            h: 50,
+        },
+    },
+    "technologies/glacialNavigation": {
+        frame: {
+            x: 700,
+            y: 100,
             w: 50,
             h: 50,
         },
     },
     "technologies/heavySifting": {
         frame: {
-            x: 650,
-            y: 650,
+            x: 700,
+            y: 150,
             w: 50,
             h: 50,
         },
@@ -1354,7 +1386,7 @@ SharkGame.Sprites = {
     "technologies/highEnergyFusion": {
         frame: {
             x: 700,
-            y: 0,
+            y: 200,
             w: 50,
             h: 50,
         },
@@ -1362,7 +1394,7 @@ SharkGame.Sprites = {
     "technologies/imperialDesigns": {
         frame: {
             x: 700,
-            y: 50,
+            y: 250,
             w: 50,
             h: 50,
         },
@@ -1370,7 +1402,7 @@ SharkGame.Sprites = {
     "technologies/industrialGradeSponge": {
         frame: {
             x: 700,
-            y: 100,
+            y: 300,
             w: 50,
             h: 50,
         },
@@ -1378,7 +1410,7 @@ SharkGame.Sprites = {
     "technologies/investi-gate-tions": {
         frame: {
             x: 700,
-            y: 150,
+            y: 350,
             w: 50,
             h: 50,
         },
@@ -1386,7 +1418,7 @@ SharkGame.Sprites = {
     "technologies/iterativeDesign": {
         frame: {
             x: 700,
-            y: 200,
+            y: 400,
             w: 50,
             h: 50,
         },
@@ -1394,7 +1426,7 @@ SharkGame.Sprites = {
     "technologies/jellyDiving": {
         frame: {
             x: 700,
-            y: 250,
+            y: 450,
             w: 50,
             h: 50,
         },
@@ -1402,7 +1434,15 @@ SharkGame.Sprites = {
     "technologies/kelpHorticulture": {
         frame: {
             x: 700,
-            y: 300,
+            y: 500,
+            w: 50,
+            h: 50,
+        },
+    },
+    "technologies/landReform": {
+        frame: {
+            x: 700,
+            y: 550,
             w: 50,
             h: 50,
         },
@@ -1410,7 +1450,7 @@ SharkGame.Sprites = {
     "technologies/laserLenses": {
         frame: {
             x: 700,
-            y: 350,
+            y: 600,
             w: 50,
             h: 50,
         },
@@ -1418,52 +1458,12 @@ SharkGame.Sprites = {
     "technologies/laserRays": {
         frame: {
             x: 700,
-            y: 400,
-            w: 50,
-            h: 50,
-        },
-    },
-    "technologies/magicBottles": {
-        frame: {
-            x: 700,
-            y: 450,
-            w: 50,
-            h: 50,
-        },
-    },
-    "technologies/mobiusShells": {
-        frame: {
-            x: 700,
-            y: 500,
-            w: 50,
-            h: 50,
-        },
-    },
-    "technologies/octalEfficiency": {
-        frame: {
-            x: 700,
-            y: 550,
-            w: 50,
-            h: 50,
-        },
-    },
-    "technologies/octopusMethodology": {
-        frame: {
-            x: 700,
-            y: 600,
-            w: 50,
-            h: 50,
-        },
-    },
-    "technologies/packHunting": {
-        frame: {
-            x: 700,
             y: 650,
             w: 50,
             h: 50,
         },
     },
-    "technologies/pearlConversion": {
+    "technologies/magicBottles": {
         frame: {
             x: 0,
             y: 700,
@@ -1471,7 +1471,7 @@ SharkGame.Sprites = {
             h: 50,
         },
     },
-    "technologies/powerfulPropulsion": {
+    "technologies/massProduction": {
         frame: {
             x: 50,
             y: 700,
@@ -1479,7 +1479,7 @@ SharkGame.Sprites = {
             h: 50,
         },
     },
-    "technologies/properPractices": {
+    "technologies/mobiusShells": {
         frame: {
             x: 100,
             y: 700,
@@ -1487,7 +1487,7 @@ SharkGame.Sprites = {
             h: 50,
         },
     },
-    "technologies/rayBiology": {
+    "technologies/octalEfficiency": {
         frame: {
             x: 150,
             y: 700,
@@ -1495,7 +1495,7 @@ SharkGame.Sprites = {
             h: 50,
         },
     },
-    "technologies/recyclerDiscovery": {
+    "technologies/octopusMethodology": {
         frame: {
             x: 200,
             y: 700,
@@ -1503,7 +1503,7 @@ SharkGame.Sprites = {
             h: 50,
         },
     },
-    "technologies/retroactiveRecordkeeping": {
+    "technologies/packHunting": {
         frame: {
             x: 250,
             y: 700,
@@ -1511,7 +1511,7 @@ SharkGame.Sprites = {
             h: 50,
         },
     },
-    "technologies/reverseEngineering": {
+    "technologies/pearlConversion": {
         frame: {
             x: 300,
             y: 700,
@@ -1519,7 +1519,7 @@ SharkGame.Sprites = {
             h: 50,
         },
     },
-    "technologies/sandbagging": {
+    "technologies/powerfulPropulsion": {
         frame: {
             x: 350,
             y: 700,
@@ -1527,7 +1527,7 @@ SharkGame.Sprites = {
             h: 50,
         },
     },
-    "technologies/seabedGeology": {
+    "technologies/properPractices": {
         frame: {
             x: 400,
             y: 700,
@@ -1535,7 +1535,7 @@ SharkGame.Sprites = {
             h: 50,
         },
     },
-    "technologies/secretSmithing": {
+    "technologies/rapidRecharging": {
         frame: {
             x: 450,
             y: 700,
@@ -1543,7 +1543,7 @@ SharkGame.Sprites = {
             h: 50,
         },
     },
-    "technologies/snailAquatences": {
+    "technologies/rayBiology": {
         frame: {
             x: 500,
             y: 700,
@@ -1551,7 +1551,7 @@ SharkGame.Sprites = {
             h: 50,
         },
     },
-    "technologies/snailBiology": {
+    "technologies/recyclerDiscovery": {
         frame: {
             x: 550,
             y: 700,
@@ -1559,7 +1559,7 @@ SharkGame.Sprites = {
             h: 50,
         },
     },
-    "technologies/sociology": {
+    "technologies/retroactiveRecordkeeping": {
         frame: {
             x: 600,
             y: 700,
@@ -1567,7 +1567,7 @@ SharkGame.Sprites = {
             h: 50,
         },
     },
-    "technologies/spongeCollection": {
+    "technologies/reverseEngineering": {
         frame: {
             x: 650,
             y: 700,
@@ -1575,7 +1575,7 @@ SharkGame.Sprites = {
             h: 50,
         },
     },
-    "technologies/sprongeBiomimicry": {
+    "technologies/sandbagging": {
         frame: {
             x: 700,
             y: 700,
@@ -1583,7 +1583,7 @@ SharkGame.Sprites = {
             h: 50,
         },
     },
-    "technologies/squidBiology": {
+    "technologies/seabedGeology": {
         frame: {
             x: 750,
             y: 0,
@@ -1591,7 +1591,7 @@ SharkGame.Sprites = {
             h: 50,
         },
     },
-    "technologies/statsDiscovery": {
+    "technologies/secretSmithing": {
         frame: {
             x: 750,
             y: 50,
@@ -1599,7 +1599,7 @@ SharkGame.Sprites = {
             h: 50,
         },
     },
-    "technologies/sunObservation": {
+    "technologies/senseOfDirection": {
         frame: {
             x: 750,
             y: 100,
@@ -1607,7 +1607,7 @@ SharkGame.Sprites = {
             h: 50,
         },
     },
-    "technologies/superShovels": {
+    "technologies/snailAquatences": {
         frame: {
             x: 750,
             y: 150,
@@ -1615,7 +1615,7 @@ SharkGame.Sprites = {
             h: 50,
         },
     },
-    "technologies/superiorSearchAlgorithms": {
+    "technologies/snailBiology": {
         frame: {
             x: 750,
             y: 200,
@@ -1623,7 +1623,7 @@ SharkGame.Sprites = {
             h: 50,
         },
     },
-    "technologies/superprocessing": {
+    "technologies/sociology": {
         frame: {
             x: 750,
             y: 250,
@@ -1631,7 +1631,7 @@ SharkGame.Sprites = {
             h: 50,
         },
     },
-    "technologies/sustainableSolutions": {
+    "technologies/spongeCollection": {
         frame: {
             x: 750,
             y: 300,
@@ -1639,7 +1639,7 @@ SharkGame.Sprites = {
             h: 50,
         },
     },
-    "technologies/teamSpirit": {
+    "technologies/sprongeBiomimicry": {
         frame: {
             x: 750,
             y: 350,
@@ -1647,7 +1647,7 @@ SharkGame.Sprites = {
             h: 50,
         },
     },
-    "technologies/thermalConditioning": {
+    "technologies/squidBiology": {
         frame: {
             x: 750,
             y: 400,
@@ -1655,7 +1655,7 @@ SharkGame.Sprites = {
             h: 50,
         },
     },
-    "technologies/thermalVents": {
+    "technologies/statsDiscovery": {
         frame: {
             x: 750,
             y: 450,
@@ -1663,7 +1663,7 @@ SharkGame.Sprites = {
             h: 50,
         },
     },
-    "technologies/transmutation": {
+    "technologies/sunObservation": {
         frame: {
             x: 750,
             y: 500,
@@ -1671,7 +1671,7 @@ SharkGame.Sprites = {
             h: 50,
         },
     },
-    "technologies/turtleBiology": {
+    "technologies/superShovels": {
         frame: {
             x: 750,
             y: 550,
@@ -1679,7 +1679,7 @@ SharkGame.Sprites = {
             h: 50,
         },
     },
-    "technologies/underwaterChemistry": {
+    "technologies/superclippers": {
         frame: {
             x: 750,
             y: 600,
@@ -1687,7 +1687,7 @@ SharkGame.Sprites = {
             h: 50,
         },
     },
-    "technologies/urchinAttraction": {
+    "technologies/superiorSearchAlgorithms": {
         frame: {
             x: 750,
             y: 650,
@@ -1695,7 +1695,7 @@ SharkGame.Sprites = {
             h: 50,
         },
     },
-    "technologies/urchinBiology": {
+    "technologies/superprocessing": {
         frame: {
             x: 750,
             y: 700,
@@ -1703,7 +1703,7 @@ SharkGame.Sprites = {
             h: 50,
         },
     },
-    "technologies/whaleCommunication": {
+    "technologies/sustainableSolutions": {
         frame: {
             x: 0,
             y: 750,
@@ -1711,7 +1711,7 @@ SharkGame.Sprites = {
             h: 50,
         },
     },
-    "technologies/wormWarriors": {
+    "technologies/teamSpirit": {
         frame: {
             x: 50,
             y: 750,
@@ -1719,7 +1719,7 @@ SharkGame.Sprites = {
             h: 50,
         },
     },
-    "technologies/xenobiology": {
+    "technologies/thermalConditioning": {
         frame: {
             x: 100,
             y: 750,
@@ -1727,9 +1727,89 @@ SharkGame.Sprites = {
             h: 50,
         },
     },
-    "technologies/jellyfishHunting": {
+    "technologies/thermalVents": {
         frame: {
             x: 150,
+            y: 750,
+            w: 50,
+            h: 50,
+        },
+    },
+    "technologies/transmutation": {
+        frame: {
+            x: 200,
+            y: 750,
+            w: 50,
+            h: 50,
+        },
+    },
+    "technologies/turtleBiology": {
+        frame: {
+            x: 250,
+            y: 750,
+            w: 50,
+            h: 50,
+        },
+    },
+    "technologies/underwaterChemistry": {
+        frame: {
+            x: 300,
+            y: 750,
+            w: 50,
+            h: 50,
+        },
+    },
+    "technologies/urchinAttraction": {
+        frame: {
+            x: 350,
+            y: 750,
+            w: 50,
+            h: 50,
+        },
+    },
+    "technologies/urchinBiology": {
+        frame: {
+            x: 400,
+            y: 750,
+            w: 50,
+            h: 50,
+        },
+    },
+    "technologies/whaleCommunication": {
+        frame: {
+            x: 450,
+            y: 750,
+            w: 50,
+            h: 50,
+        },
+    },
+    "technologies/whaleSong": {
+        frame: {
+            x: 500,
+            y: 750,
+            w: 50,
+            h: 50,
+        },
+    },
+    "technologies/wormWarriors": {
+        frame: {
+            x: 550,
+            y: 750,
+            w: 50,
+            h: 50,
+        },
+    },
+    "technologies/xenobiology": {
+        frame: {
+            x: 600,
+            y: 750,
+            w: 50,
+            h: 50,
+        },
+    },
+    "technologies/jellyfishHunting": {
+        frame: {
+            x: 650,
             y: 750,
             w: 49,
             h: 49,
@@ -1737,7 +1817,7 @@ SharkGame.Sprites = {
     },
     "actions/getSeabedStripper": {
         frame: {
-            x: 199,
+            x: 699,
             y: 750,
             w: 48,
             h: 45,
@@ -1745,7 +1825,7 @@ SharkGame.Sprites = {
     },
     "technologies/sentientCircuitBoards": {
         frame: {
-            x: 247,
+            x: 747,
             y: 750,
             w: 46,
             h: 46,
@@ -1753,133 +1833,13 @@ SharkGame.Sprites = {
     },
     "aspects/amorphousAssembly": {
         frame: {
-            x: 293,
-            y: 750,
-            w: 32,
-            h: 32,
-        },
-    },
-    "aspects/apotheosis": {
-        frame: {
-            x: 325,
-            y: 750,
-            w: 32,
-            h: 32,
-        },
-    },
-    "aspects/clawSharpening": {
-        frame: {
-            x: 357,
-            y: 750,
-            w: 32,
-            h: 32,
-        },
-    },
-    "aspects/cleanSlate": {
-        frame: {
-            x: 389,
-            y: 750,
-            w: 32,
-            h: 32,
-        },
-    },
-    "aspects/collectiveCooperation": {
-        frame: {
-            x: 421,
-            y: 750,
-            w: 32,
-            h: 32,
-        },
-    },
-    "aspects/constructedConception": {
-        frame: {
-            x: 453,
-            y: 750,
-            w: 32,
-            h: 32,
-        },
-    },
-    "aspects/coordinatedCooperation": {
-        frame: {
-            x: 485,
-            y: 750,
-            w: 32,
-            h: 32,
-        },
-    },
-    "aspects/crustaceanAptitude": {
-        frame: {
-            x: 517,
-            y: 750,
-            w: 32,
-            h: 32,
-        },
-    },
-    "aspects/crystallineSkin": {
-        frame: {
-            x: 549,
-            y: 750,
-            w: 32,
-            h: 32,
-        },
-    },
-    "aspects/destinyGamble": {
-        frame: {
-            x: 581,
-            y: 750,
-            w: 32,
-            h: 32,
-        },
-    },
-    "aspects/distantForesight": {
-        frame: {
-            x: 613,
-            y: 750,
-            w: 32,
-            h: 32,
-        },
-    },
-    "aspects/doubleTime": {
-        frame: {
-            x: 645,
-            y: 750,
-            w: 32,
-            h: 32,
-        },
-    },
-    "aspects/extensiveOrganization": {
-        frame: {
-            x: 677,
-            y: 750,
-            w: 32,
-            h: 32,
-        },
-    },
-    "aspects/gumption": {
-        frame: {
-            x: 709,
-            y: 750,
-            w: 32,
-            h: 32,
-        },
-    },
-    "aspects/infinityVision": {
-        frame: {
-            x: 741,
-            y: 750,
-            w: 32,
-            h: 32,
-        },
-    },
-    "aspects/internalCalculator": {
-        frame: {
             x: 800,
             y: 0,
             w: 32,
             h: 32,
         },
     },
-    "aspects/mechanicalManifestation": {
+    "aspects/apotheosis": {
         frame: {
             x: 800,
             y: 32,
@@ -1887,7 +1847,7 @@ SharkGame.Sprites = {
             h: 32,
         },
     },
-    "aspects/meditation": {
+    "aspects/clawSharpening": {
         frame: {
             x: 800,
             y: 64,
@@ -1895,7 +1855,7 @@ SharkGame.Sprites = {
             h: 32,
         },
     },
-    "aspects/overtime": {
+    "aspects/cleanSlate": {
         frame: {
             x: 800,
             y: 96,
@@ -1903,7 +1863,7 @@ SharkGame.Sprites = {
             h: 32,
         },
     },
-    "aspects/pathOfEnlightenment": {
+    "aspects/collectiveCooperation": {
         frame: {
             x: 800,
             y: 128,
@@ -1911,7 +1871,7 @@ SharkGame.Sprites = {
             h: 32,
         },
     },
-    "aspects/pathOfIndustry": {
+    "aspects/constructedConception": {
         frame: {
             x: 800,
             y: 160,
@@ -1919,7 +1879,7 @@ SharkGame.Sprites = {
             h: 32,
         },
     },
-    "aspects/pathOfTime": {
+    "aspects/coordinatedCooperation": {
         frame: {
             x: 800,
             y: 192,
@@ -1927,7 +1887,7 @@ SharkGame.Sprites = {
             h: 32,
         },
     },
-    "aspects/patience": {
+    "aspects/crustaceanAptitude": {
         frame: {
             x: 800,
             y: 224,
@@ -1935,7 +1895,7 @@ SharkGame.Sprites = {
             h: 32,
         },
     },
-    "aspects/syntheticTransmutation": {
+    "aspects/crystallineSkin": {
         frame: {
             x: 800,
             y: 256,
@@ -1943,7 +1903,7 @@ SharkGame.Sprites = {
             h: 32,
         },
     },
-    "aspects/theDial": {
+    "aspects/destinyGamble": {
         frame: {
             x: 800,
             y: 288,
@@ -1951,7 +1911,7 @@ SharkGame.Sprites = {
             h: 32,
         },
     },
-    "aspects/theHourHand": {
+    "aspects/distantForesight": {
         frame: {
             x: 800,
             y: 320,
@@ -1959,7 +1919,7 @@ SharkGame.Sprites = {
             h: 32,
         },
     },
-    "aspects/theMinuteHand": {
+    "aspects/doubleTime": {
         frame: {
             x: 800,
             y: 352,
@@ -1967,7 +1927,7 @@ SharkGame.Sprites = {
             h: 32,
         },
     },
-    "aspects/theMinuteHandCentered": {
+    "aspects/extensiveOrganization": {
         frame: {
             x: 800,
             y: 384,
@@ -1975,7 +1935,7 @@ SharkGame.Sprites = {
             h: 32,
         },
     },
-    "aspects/thePlan": {
+    "aspects/gumption": {
         frame: {
             x: 800,
             y: 416,
@@ -1983,7 +1943,7 @@ SharkGame.Sprites = {
             h: 32,
         },
     },
-    "aspects/theSecondHand": {
+    "aspects/infinityVision": {
         frame: {
             x: 800,
             y: 448,
@@ -1991,7 +1951,7 @@ SharkGame.Sprites = {
             h: 32,
         },
     },
-    "aspects/tokenOfIndustry": {
+    "aspects/internalCalculator": {
         frame: {
             x: 800,
             y: 480,
@@ -1999,58 +1959,178 @@ SharkGame.Sprites = {
             h: 32,
         },
     },
-    "aspects/static/respec": {
+    "aspects/mechanicalManifestation": {
         frame: {
             x: 800,
             y: 512,
+            w: 32,
+            h: 32,
+        },
+    },
+    "aspects/meditation": {
+        frame: {
+            x: 800,
+            y: 544,
+            w: 32,
+            h: 32,
+        },
+    },
+    "aspects/overtime": {
+        frame: {
+            x: 800,
+            y: 576,
+            w: 32,
+            h: 32,
+        },
+    },
+    "aspects/pathOfEnlightenment": {
+        frame: {
+            x: 800,
+            y: 608,
+            w: 32,
+            h: 32,
+        },
+    },
+    "aspects/pathOfIndustry": {
+        frame: {
+            x: 800,
+            y: 640,
+            w: 32,
+            h: 32,
+        },
+    },
+    "aspects/pathOfTime": {
+        frame: {
+            x: 800,
+            y: 672,
+            w: 32,
+            h: 32,
+        },
+    },
+    "aspects/patience": {
+        frame: {
+            x: 800,
+            y: 704,
+            w: 32,
+            h: 32,
+        },
+    },
+    "aspects/syntheticTransmutation": {
+        frame: {
+            x: 800,
+            y: 736,
+            w: 32,
+            h: 32,
+        },
+    },
+    "aspects/theDial": {
+        frame: {
+            x: 793,
+            y: 768,
+            w: 32,
+            h: 32,
+        },
+    },
+    "aspects/theHourHand": {
+        frame: {
+            x: 0,
+            y: 800,
+            w: 32,
+            h: 32,
+        },
+    },
+    "aspects/theMinuteHand": {
+        frame: {
+            x: 32,
+            y: 800,
+            w: 32,
+            h: 32,
+        },
+    },
+    "aspects/theMinuteHandCentered": {
+        frame: {
+            x: 64,
+            y: 800,
+            w: 32,
+            h: 32,
+        },
+    },
+    "aspects/thePlan": {
+        frame: {
+            x: 96,
+            y: 800,
+            w: 32,
+            h: 32,
+        },
+    },
+    "aspects/theSecondHand": {
+        frame: {
+            x: 128,
+            y: 800,
+            w: 32,
+            h: 32,
+        },
+    },
+    "aspects/tokenOfIndustry": {
+        frame: {
+            x: 160,
+            y: 800,
+            w: 32,
+            h: 32,
+        },
+    },
+    "aspects/static/respec": {
+        frame: {
+            x: 192,
+            y: 800,
             w: 30,
             h: 30,
         },
     },
     "aspects/static/respecAll": {
         frame: {
-            x: 800,
-            y: 542,
+            x: 222,
+            y: 800,
             w: 30,
             h: 30,
         },
     },
     "aspects/static/zoom": {
         frame: {
-            x: 800,
-            y: 572,
+            x: 252,
+            y: 800,
             w: 30,
             h: 30,
         },
     },
     "general/hole": {
         frame: {
-            x: 800,
-            y: 602,
+            x: 282,
+            y: 800,
             w: 28,
             h: 28,
         },
     },
     "general/slottedmarker": {
         frame: {
-            x: 800,
-            y: 630,
+            x: 310,
+            y: 800,
             w: 28,
             h: 28,
         },
     },
     "general/theToken": {
         frame: {
-            x: 800,
-            y: 658,
+            x: 338,
+            y: 800,
             w: 28,
             h: 21,
         },
     },
     "general/holeoverlay": {
         frame: {
-            x: 800,
-            y: 679,
+            x: 366,
+            y: 800,
             w: 24,
             h: 24,
         },
@@ -2058,7 +2138,7 @@ SharkGame.Sprites = {
     "actions/prySponge2": {
         frame: {
             x: 550,
-            y: 300,
+            y: 450,
             w: 50,
             h: 50,
         },
